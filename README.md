@@ -1,8 +1,8 @@
 # Wren-Translate-270M (ELEJOAI)
 
 [![License](https://img.shields.io/badge/License-Research%20Free%20%7C%20Commercial%20License-blue.svg)](LICENSE)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Wren--Translate--270M--6L-yellow.svg)](https://huggingface.co/deansy/Wren-Translate-270M-6L)
-[![Demo Space](https://img.shields.io/badge/🤗%20Demo-Gradio%20Space-teal.svg)](https://huggingface.co/spaces/deansy/Wren-Translate-270M-Demo)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Wren--Translate--270M--6L-yellow.svg)](https://huggingface.co/ELEJOAI/Wren-Translate-270M-6L)
+[![Demo Space](https://img.shields.io/badge/🤗%20Demo-Gradio%20Space-teal.svg)](https://huggingface.co/spaces/ELEJOAI/Wren-Translate-270M-Demo)
 [![Languages](https://img.shields.io/badge/Languages-70-green.svg)](#supported-languages-70-languages)
 [![Zero Contamination](https://img.shields.io/badge/WMT24%2B%2B%20%2F%20FLORES%20Overlap-0.0%25-brightgreen.svg)](eval_results/audit_big70_v3_clean.json)
 
@@ -45,7 +45,7 @@ pip install torch transformers sentencepiece
 ```python
 from wren_infer import WrenTranslator
 
-tr = WrenTranslator("deansy/Wren-Translate-270M-6L")
+tr = WrenTranslator("ELEJOAI/Wren-Translate-270M-6L")
 
 res = tr.translate(
     "On-device neural machine translation works offline with zero cloud latency.",

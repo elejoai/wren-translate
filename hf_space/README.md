@@ -19,7 +19,7 @@ Live interactive demo for **Wren-Translate-270M** (M6 Clean Commercial, 100% `co
 
 ## Deployment Instructions
 1. `wren_infer.py` is bundled alongside `app.py` and `requirements.txt`.
-2. Default model repo: `WREN_MODEL_ID = deansy/Wren-Translate-270M-6L`.
+2. Default model repo: `WREN_MODEL_ID = ELEJOAI/Wren-Translate-270M-6L`.
    - While the model repo is Private, add a Space Secret named `HF_TOKEN` with read access (or switch both the model repo and Space to Public to run with zero token).
 3. Works out of the box on Hugging Face **CPU Basic (free)** or **ZeroGPU**.
 4. **GitHub & Benchmarks**: <https://github.com/elejoai/wren-translate> | **Commercial Licensing**: **ELEJOAI** (`x@elejoai.com`).

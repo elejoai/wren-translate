@@ -9,7 +9,7 @@ import time
 import gradio as gr
 from wren_infer import LANG_NAMES, WrenTranslator
 
-MODEL_ID = os.environ.get("WREN_MODEL_ID", "deansy/Wren-Translate-270M-6L")
+MODEL_ID = os.environ.get("WREN_MODEL_ID", "ELEJOAI/Wren-Translate-270M-6L")
 
 _TRANSLATOR = None
 

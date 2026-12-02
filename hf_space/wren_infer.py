@@ -6,7 +6,7 @@ Zero internal repository dependencies — works directly with Hugging Face Hub c
 
 Example:
     from wren_infer import WrenTranslator
-    tr = WrenTranslator("deansy/Wren-Translate-270M-6L")
+    tr = WrenTranslator("ELEJOAI/Wren-Translate-270M-6L")
     res = tr.translate("Artificial intelligence is reshaping mobile computing.", "en", "zh", verify=True)
     print(res)
 """
