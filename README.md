@@ -1,5 +1,6 @@
 # Wren-Translate-270M (ELEJOAI)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740679.svg)](https://doi.org/10.5281/zenodo.24740679)
 [![License](https://img.shields.io/badge/License-Research%20Free%20%7C%20Commercial%20License-blue.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Wren--Translate--270M--6L-yellow.svg)](https://huggingface.co/ELEJOAI/Wren-Translate-270M-6L)
 [![Demo Space](https://img.shields.io/badge/🤗%20Demo-Gradio%20Space-teal.svg)](https://huggingface.co/spaces/ELEJOAI/Wren-Translate-270M-Demo)
@@ -110,7 +111,8 @@ print(res["n1_self_check"])
 | Path | Description |
 |---|---|
 | [`wren_infer.py`](wren_infer.py) | Standalone 70-language inference & zero-extra-weight `Wren-N1` verifier |
-| [`docs/wren_translate_m6_whitepaper.md`](docs/wren_translate_m6_whitepaper.md) | Technical whitepaper (architecture, quantization, mobile benchmarks, full results) |
+| [`docs/Wren-Translate-270M-Technical-Report.pdf`](docs/Wren-Translate-270M-Technical-Report.pdf) | Official Technical Report PDF ([DOI: 10.5281/zenodo.24740679](https://doi.org/10.5281/zenodo.24740679)) |
+| [`docs/wren_translate_m6_whitepaper.md`](docs/wren_translate_m6_whitepaper.md) | Technical whitepaper (Chinese) |
 | [`docs/halomi_n1_submission_m6.md`](docs/halomi_n1_submission_m6.md) | HalOmi zero-retrain self-check submission report |
 | [`eval/`](eval/) | Official `WMT24++` / `FLORES-12` evaluation harness and chart generator |
 | [`eval_results/`](eval_results/) | Verified metric JSONs, decontamination audit (`0.0%`), HalOmi TSV, and compressed row-level predictions |
@@ -122,6 +124,23 @@ print(res["n1_self_check"])
 ## Supported Languages (70 Languages)
 
 `af, ar, az, be, bg, bn, bs, ca, ceb, cs, cy, da, de, el, en, es, et, eu, fa, fi, fr, gl, gu, he, hi, hr, hu, id, is, it, ja, ka, kk, km, ko, lo, lt, lv, mk, mn, mr, ms, mt, my, nb, ne, nl, pa, pl, pt, ro, ru, sk, sl, sq, sr, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, yue, zh`.
+
+---
+
+## Citation
+
+```bibtex
+@misc{zou2026wrentranslate270m,
+  author       = {Zou, Dingyuan and Feng, Xianwei and Zhang, Xiao and Yang, Chao},
+  title        = {Wren-Translate-270M: On-Device 70-Language Neural Machine Translation and Zero-Retrain Hallucination/Omission Self-Check},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {v1.0.0-m6},
+  doi          = {10.5281/zenodo.24740679},
+  url          = {https://doi.org/10.5281/zenodo.24740679}
+}
+```
 
 ---
 

@@ -39,15 +39,15 @@
 <text x="160.4" y="102" class="tick" fill="#1d4ed8">← 200 MB mobile gate</text>
 <line x1="156.4" y1="86" x2="156.4" y2="368" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="3,3" opacity="0.5"/>
 <circle cx="145.6" cy="195.5" r="9" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
-<text x="157.6" y="185.5" class="lbl">Wren M6-6L Clean (270M, 187 MB): 84.70</text>
+<text x="157.6" y="183.5" class="lbl">Wren M6-6L Clean (270M, 187 MB): 84.70</text>
 <circle cx="145.6" cy="211.1" r="6" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="157.6" y="227.1" class="lbl">Wren t5g7 Dev (270M, 187 MB): 84.23</text>
+<text x="157.6" y="229.1" class="lbl">Wren t5g7 Dev (270M, 187 MB): 84.23</text>
 <circle cx="344.3" cy="326.2" r="6" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
 <text x="356.3" y="330.2" class="lbl">NLLB-600M (~650 MB): 80.76</text>
 <circle cx="506.7" cy="193.5" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
-<text x="341.7" y="181.5" class="lbl">Hy-MT2-1.8B (~1.8 GB): 84.76</text>
+<text x="391.7" y="217.5" class="lbl">Hy-MT2-1.8B (~1.8 GB): 84.76</text>
 <circle cx="723.1" cy="118.2" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
-<text x="568.1" y="134.2" class="lbl">Hy-MT2-7B (~7.0 GB): 87.03</text>
+<text x="543.1" y="108.2" class="lbl">Hy-MT2-7B (~7.0 GB): 87.03</text>
 <text x="427.5" y="416" text-anchor="middle" class="sub">Deployable Footprint (MB, log scale)</text>
 <text x="20" y="227.0" text-anchor="middle" class="sub" transform="rotate(-90 20 227.0)">FLORES-12 COMET-22</text>
 </svg>
