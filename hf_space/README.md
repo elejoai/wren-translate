@@ -2,13 +2,13 @@
 title: Wren-Translate-270M (70 Languages + N1 Self-Check)
 emoji: 🐦
 colorFrom: blue
-colorTo: teal
+colorTo: green
 sdk: gradio
 sdk_version: 4.44.0
 app_file: app.py
 pinned: false
 license: other
-short_description: 70-language 270M on-device MT + 0-MB HalOmi hallucination/omission self-check
+short_description: 70-lang 270M on-device MT & 0-MB HalOmi self-check
 ---
 
 # Wren-Translate-270M Interactive Demo
