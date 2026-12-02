@@ -1,0 +1,2783 @@
+{
+ "systems": {
+  "nllb600": "work/runs/teval/nllb600_70.jsonl",
+  "t5g7": "work/runs/teval/t5g7_70.jsonl",
+  "b1": "work/eval/m6/m6_b1_6l/flores_274.jsonl"
+ },
+ "per_dir": {
+  "nllb600": {
+   "af-en": {
+    "chrf": 73.0
+   },
+   "af-zh": {
+    "chrf": 26.97
+   },
+   "ar-en": {
+    "chrf": 62.68
+   },
+   "ar-zh": {
+    "chrf": 24.53
+   },
+   "az-en": {
+    "chrf": 52.26
+   },
+   "az-zh": {
+    "chrf": 24.17
+   },
+   "be-en": {
+    "chrf": 50.14
+   },
+   "be-zh": {
+    "chrf": 22.92
+   },
+   "bg-en": {
+    "chrf": 63.59
+   },
+   "bg-zh": {
+    "chrf": 24.93
+   },
+   "bn-en": {
+    "chrf": 59.11
+   },
+   "bn-zh": {
+    "chrf": 24.43
+   },
+   "bs-en": {
+    "chrf": 64.14
+   },
+   "bs-zh": {
+    "chrf": 25.08
+   },
+   "ca-en": {
+    "chrf": 66.75
+   },
+   "ca-zh": {
+    "chrf": 26.04
+   },
+   "ceb-en": {
+    "chrf": 64.07
+   },
+   "ceb-zh": {
+    "chrf": 25.04
+   },
+   "cs-en": {
+    "chrf": 61.32
+   },
+   "cs-zh": {
+    "chrf": 24.43
+   },
+   "cy-en": {
+    "chrf": 69.39
+   },
+   "cy-zh": {
+    "chrf": 25.27
+   },
+   "da-en": {
+    "chrf": 68.15
+   },
+   "da-zh": {
+    "chrf": 25.89
+   },
+   "de-en": {
+    "chrf": 65.89
+   },
+   "de-zh": {
+    "chrf": 26.16
+   },
+   "el-en": {
+    "chrf": 60.03
+   },
+   "el-zh": {
+    "chrf": 23.19
+   },
+   "en-af": {
+    "chrf": 61.99
+   },
+   "en-ar": {
+    "chrf": 52.38
+   },
+   "en-az": {
+    "chrf": 40.65
+   },
+   "en-be": {
+    "chrf": 39.45
+   },
+   "en-bg": {
+    "chrf": 62.07
+   },
+   "en-bn": {
+    "chrf": 46.17
+   },
+   "en-bs": {
+    "chrf": 54.95
+   },
+   "en-ca": {
+    "chrf": 62.03
+   },
+   "en-ceb": {
+    "chrf": 55.7
+   },
+   "en-cs": {
+    "chrf": 52.04
+   },
+   "en-cy": {
+    "chrf": 56.79
+   },
+   "en-da": {
+    "chrf": 61.62
+   },
+   "en-de": {
+    "chrf": 60.3
+   },
+   "en-el": {
+    "chrf": 50.26
+   },
+   "en-es": {
+    "chrf": 53.57
+   },
+   "en-et": {
+    "chrf": 50.8
+   },
+   "en-eu": {
+    "chrf": 46.36
+   },
+   "en-fa": {
+    "chrf": 47.4
+   },
+   "en-fi": {
+    "chrf": 49.61
+   },
+   "en-fr": {
+    "chrf": 67.95
+   },
+   "en-gl": {
+    "chrf": 57.88
+   },
+   "en-gu": {
+    "chrf": 47.75
+   },
+   "en-he": {
+    "chrf": 49.91
+   },
+   "en-hi": {
+    "chrf": 55.83
+   },
+   "en-hr": {
+    "chrf": 52.76
+   },
+   "en-hu": {
+    "chrf": 51.22
+   },
+   "en-id": {
+    "chrf": 66.24
+   },
+   "en-is": {
+    "chrf": 45.55
+   },
+   "en-it": {
+    "chrf": 55.77
+   },
+   "en-ja": {
+    "chrf": 31.84
+   },
+   "en-ka": {
+    "chrf": 46.63
+   },
+   "en-kk": {
+    "chrf": 46.66
+   },
+   "en-km": {
+    "chrf": 42.59
+   },
+   "en-ko": {
+    "chrf": 31.64
+   },
+   "en-lo": {
+    "chrf": 50.13
+   },
+   "en-lt": {
+    "chrf": 50.45
+   },
+   "en-lv": {
+    "chrf": 44.87
+   },
+   "en-mk": {
+    "chrf": 55.68
+   },
+   "en-mn": {
+    "chrf": 37.36
+   },
+   "en-mr": {
+    "chrf": 45.13
+   },
+   "en-ms": {
+    "chrf": 64.25
+   },
+   "en-mt": {
+    "chrf": 59.01
+   },
+   "en-my": {
+    "chrf": 37.84
+   },
+   "en-nb": {
+    "chrf": 56.41
+   },
+   "en-ne": {
+    "chrf": 47.64
+   },
+   "en-nl": {
+    "chrf": 54.32
+   },
+   "en-pa": {
+    "chrf": 49.89
+   },
+   "en-pl": {
+    "chrf": 47.0
+   },
+   "en-pt": {
+    "chrf": 68.48
+   },
+   "en-ro": {
+    "chrf": 60.81
+   },
+   "en-ru": {
+    "chrf": 54.57
+   },
+   "en-sk": {
+    "chrf": 53.66
+   },
+   "en-sl": {
+    "chrf": 51.79
+   },
+   "en-sq": {
+    "chrf": 55.57
+   },
+   "en-sr": {
+    "chrf": 51.19
+   },
+   "en-sv": {
+    "chrf": 61.06
+   },
+   "en-sw": {
+    "chrf": 59.85
+   },
+   "en-ta": {
+    "chrf": 50.26
+   },
+   "en-te": {
+    "chrf": 51.24
+   },
+   "en-th": {
+    "chrf": 43.92
+   },
+   "en-tl": {
+    "chrf": 56.57
+   },
+   "en-tr": {
+    "chrf": 52.85
+   },
+   "en-ug": {
+    "chrf": 38.81
+   },
+   "en-uk": {
+    "chrf": 51.48
+   },
+   "en-ur": {
+    "chrf": 47.2
+   },
+   "en-uz": {
+    "chrf": 48.01
+   },
+   "en-vi": {
+    "chrf": 57.45
+   },
+   "en-yue": {
+    "chrf": 19.51
+   },
+   "en-zh": {
+    "chrf": 29.66
+   },
+   "es-en": {
+    "chrf": 56.61
+   },
+   "es-zh": {
+    "chrf": 22.6
+   },
+   "et-en": {
+    "chrf": 58.92
+   },
+   "et-zh": {
+    "chrf": 23.41
+   },
+   "eu-en": {
+    "chrf": 56.48
+   },
+   "eu-zh": {
+    "chrf": 23.86
+   },
+   "fa-en": {
+    "chrf": 57.94
+   },
+   "fa-zh": {
+    "chrf": 25.5
+   },
+   "fi-en": {
+    "chrf": 56.03
+   },
+   "fi-zh": {
+    "chrf": 23.19
+   },
+   "fr-en": {
+    "chrf": 65.08
+   },
+   "fr-zh": {
+    "chrf": 24.74
+   },
+   "gl-en": {
+    "chrf": 63.66
+   },
+   "gl-zh": {
+    "chrf": 24.41
+   },
+   "gu-en": {
+    "chrf": 60.89
+   },
+   "gu-zh": {
+    "chrf": 26.03
+   },
+   "he-en": {
+    "chrf": 61.13
+   },
+   "he-zh": {
+    "chrf": 22.97
+   },
+   "hi-en": {
+    "chrf": 64.52
+   },
+   "hi-zh": {
+    "chrf": 26.07
+   },
+   "hr-en": {
+    "chrf": 60.51
+   },
+   "hr-zh": {
+    "chrf": 24.58
+   },
+   "hu-en": {
+    "chrf": 58.77
+   },
+   "hu-zh": {
+    "chrf": 23.87
+   },
+   "id-en": {
+    "chrf": 65.45
+   },
+   "id-zh": {
+    "chrf": 26.85
+   },
+   "is-en": {
+    "chrf": 52.95
+   },
+   "is-zh": {
+    "chrf": 19.42
+   },
+   "it-en": {
+    "chrf": 59.22
+   },
+   "it-zh": {
+    "chrf": 23.45
+   },
+   "ja-en": {
+    "chrf": 51.18
+   },
+   "ja-zh": {
+    "chrf": 23.71
+   },
+   "ka-en": {
+    "chrf": 53.07
+   },
+   "ka-zh": {
+    "chrf": 23.47
+   },
+   "kk-en": {
+    "chrf": 56.24
+   },
+   "kk-zh": {
+    "chrf": 24.06
+   },
+   "km-en": {
+    "chrf": 56.3
+   },
+   "km-zh": {
+    "chrf": 23.47
+   },
+   "ko-en": {
+    "chrf": 52.01
+   },
+   "ko-zh": {
+    "chrf": 25.28
+   },
+   "lo-en": {
+    "chrf": 57.31
+   },
+   "lo-zh": {
+    "chrf": 23.37
+   },
+   "lt-en": {
+    "chrf": 56.62
+   },
+   "lt-zh": {
+    "chrf": 23.81
+   },
+   "lv-en": {
+    "chrf": 56.59
+   },
+   "lv-zh": {
+    "chrf": 22.33
+   },
+   "mk-en": {
+    "chrf": 62.46
+   },
+   "mk-zh": {
+    "chrf": 25.01
+   },
+   "mn-en": {
+    "chrf": 50.32
+   },
+   "mn-zh": {
+    "chrf": 21.04
+   },
+   "mr-en": {
+    "chrf": 60.49
+   },
+   "mr-zh": {
+    "chrf": 25.93
+   },
+   "ms-en": {
+    "chrf": 66.15
+   },
+   "ms-zh": {
+    "chrf": 25.6
+   },
+   "mt-en": {
+    "chrf": 73.42
+   },
+   "mt-zh": {
+    "chrf": 26.42
+   },
+   "my-en": {
+    "chrf": 51.87
+   },
+   "my-zh": {
+    "chrf": 21.79
+   },
+   "nb-en": {
+    "chrf": 63.04
+   },
+   "nb-zh": {
+    "chrf": 23.28
+   },
+   "ne-en": {
+    "chrf": 63.02
+   },
+   "ne-zh": {
+    "chrf": 25.54
+   },
+   "nl-en": {
+    "chrf": 59.15
+   },
+   "nl-zh": {
+    "chrf": 23.14
+   },
+   "pa-en": {
+    "chrf": 63.1
+   },
+   "pa-zh": {
+    "chrf": 25.48
+   },
+   "pl-en": {
+    "chrf": 56.08
+   },
+   "pl-zh": {
+    "chrf": 22.18
+   },
+   "pt-en": {
+    "chrf": 69.88
+   },
+   "pt-zh": {
+    "chrf": 25.63
+   },
+   "ro-en": {
+    "chrf": 67.6
+   },
+   "ro-zh": {
+    "chrf": 27.48
+   },
+   "ru-en": {
+    "chrf": 58.29
+   },
+   "ru-zh": {
+    "chrf": 24.34
+   },
+   "sk-en": {
+    "chrf": 60.4
+   },
+   "sk-zh": {
+    "chrf": 24.6
+   },
+   "sl-en": {
+    "chrf": 57.54
+   },
+   "sl-zh": {
+    "chrf": 23.6
+   },
+   "sq-en": {
+    "chrf": 63.94
+   },
+   "sq-zh": {
+    "chrf": 26.09
+   },
+   "sr-en": {
+    "chrf": 61.35
+   },
+   "sr-zh": {
+    "chrf": 25.27
+   },
+   "sv-en": {
+    "chrf": 67.15
+   },
+   "sv-zh": {
+    "chrf": 24.93
+   },
+   "sw-en": {
+    "chrf": 63.6
+   },
+   "sw-zh": {
+    "chrf": 24.91
+   },
+   "ta-en": {
+    "chrf": 56.18
+   },
+   "ta-zh": {
+    "chrf": 22.84
+   },
+   "te-en": {
+    "chrf": 61.4
+   },
+   "te-zh": {
+    "chrf": 24.26
+   },
+   "th-en": {
+    "chrf": 53.13
+   },
+   "th-zh": {
+    "chrf": 23.77
+   },
+   "tl-en": {
+    "chrf": 65.48
+   },
+   "tl-zh": {
+    "chrf": 26.09
+   },
+   "tr-en": {
+    "chrf": 60.62
+   },
+   "tr-zh": {
+    "chrf": 24.82
+   },
+   "ug-en": {
+    "chrf": 47.01
+   },
+   "ug-zh": {
+    "chrf": 20.83
+   },
+   "uk-en": {
+    "chrf": 61.43
+   },
+   "uk-zh": {
+    "chrf": 26.15
+   },
+   "ur-en": {
+    "chrf": 59.92
+   },
+   "ur-zh": {
+    "chrf": 23.83
+   },
+   "uz-en": {
+    "chrf": 56.62
+   },
+   "uz-zh": {
+    "chrf": 24.43
+   },
+   "vi-en": {
+    "chrf": 59.55
+   },
+   "vi-zh": {
+    "chrf": 27.37
+   },
+   "yue-en": {
+    "chrf": 52.57
+   },
+   "yue-zh": {
+    "chrf": 32.72
+   },
+   "zh-af": {
+    "chrf": 44.28
+   },
+   "zh-ar": {
+    "chrf": 38.46
+   },
+   "zh-az": {
+    "chrf": 34.3
+   },
+   "zh-be": {
+    "chrf": 33.23
+   },
+   "zh-bg": {
+    "chrf": 44.55
+   },
+   "zh-bn": {
+    "chrf": 34.32
+   },
+   "zh-bs": {
+    "chrf": 40.62
+   },
+   "zh-ca": {
+    "chrf": 45.27
+   },
+   "zh-ceb": {
+    "chrf": 43.46
+   },
+   "zh-cs": {
+    "chrf": 38.41
+   },
+   "zh-cy": {
+    "chrf": 37.86
+   },
+   "zh-da": {
+    "chrf": 43.57
+   },
+   "zh-de": {
+    "chrf": 43.54
+   },
+   "zh-el": {
+    "chrf": 37.2
+   },
+   "zh-en": {
+    "chrf": 53.34
+   },
+   "zh-es": {
+    "chrf": 43.84
+   },
+   "zh-et": {
+    "chrf": 37.94
+   },
+   "zh-eu": {
+    "chrf": 37.99
+   },
+   "zh-fa": {
+    "chrf": 39.05
+   },
+   "zh-fi": {
+    "chrf": 38.56
+   },
+   "zh-fr": {
+    "chrf": 50.04
+   },
+   "zh-gl": {
+    "chrf": 43.77
+   },
+   "zh-gu": {
+    "chrf": 35.94
+   },
+   "zh-he": {
+    "chrf": 35.15
+   },
+   "zh-hi": {
+    "chrf": 40.74
+   },
+   "zh-hr": {
+    "chrf": 40.25
+   },
+   "zh-hu": {
+    "chrf": 39.56
+   },
+   "zh-id": {
+    "chrf": 50.23
+   },
+   "zh-is": {
+    "chrf": 35.8
+   },
+   "zh-it": {
+    "chrf": 43.98
+   },
+   "zh-ja": {
+    "chrf": 25.22
+   },
+   "zh-ka": {
+    "chrf": 38.25
+   },
+   "zh-kk": {
+    "chrf": 36.45
+   },
+   "zh-km": {
+    "chrf": 33.62
+   },
+   "zh-ko": {
+    "chrf": 24.86
+   },
+   "zh-lo": {
+    "chrf": 39.81
+   },
+   "zh-lt": {
+    "chrf": 40.72
+   },
+   "zh-lv": {
+    "chrf": 33.26
+   },
+   "zh-mk": {
+    "chrf": 41.85
+   },
+   "zh-mn": {
+    "chrf": 31.42
+   },
+   "zh-mr": {
+    "chrf": 34.31
+   },
+   "zh-ms": {
+    "chrf": 48.21
+   },
+   "zh-mt": {
+    "chrf": 39.17
+   },
+   "zh-my": {
+    "chrf": 33.18
+   },
+   "zh-nb": {
+    "chrf": 41.72
+   },
+   "zh-ne": {
+    "chrf": 35.35
+   },
+   "zh-nl": {
+    "chrf": 43.86
+   },
+   "zh-pa": {
+    "chrf": 35.81
+   },
+   "zh-pl": {
+    "chrf": 37.45
+   },
+   "zh-pt": {
+    "chrf": 47.25
+   },
+   "zh-ro": {
+    "chrf": 44.19
+   },
+   "zh-ru": {
+    "chrf": 41.47
+   },
+   "zh-sk": {
+    "chrf": 37.95
+   },
+   "zh-sl": {
+    "chrf": 39.66
+   },
+   "zh-sq": {
+    "chrf": 42.25
+   },
+   "zh-sr": {
+    "chrf": 38.67
+   },
+   "zh-sv": {
+    "chrf": 43.18
+   },
+   "zh-sw": {
+    "chrf": 45.48
+   },
+   "zh-ta": {
+    "chrf": 38.43
+   },
+   "zh-te": {
+    "chrf": 37.49
+   },
+   "zh-th": {
+    "chrf": 34.62
+   },
+   "zh-tl": {
+    "chrf": 42.63
+   },
+   "zh-tr": {
+    "chrf": 38.91
+   },
+   "zh-ug": {
+    "chrf": 32.87
+   },
+   "zh-uk": {
+    "chrf": 38.32
+   },
+   "zh-ur": {
+    "chrf": 36.2
+   },
+   "zh-uz": {
+    "chrf": 38.13
+   },
+   "zh-vi": {
+    "chrf": 45.9
+   },
+   "zh-yue": {
+    "chrf": 23.52
+   }
+  },
+  "t5g7": {
+   "af-en": {
+    "chrf": 70.69
+   },
+   "af-zh": {
+    "chrf": 30.32
+   },
+   "ar-en": {
+    "chrf": 55.73
+   },
+   "ar-zh": {
+    "chrf": 26.28
+   },
+   "az-en": {
+    "chrf": 49.09
+   },
+   "az-zh": {
+    "chrf": 25.69
+   },
+   "be-en": {
+    "chrf": 48.27
+   },
+   "be-zh": {
+    "chrf": 25.41
+   },
+   "bg-en": {
+    "chrf": 61.23
+   },
+   "bg-zh": {
+    "chrf": 29.56
+   },
+   "bn-en": {
+    "chrf": 52.08
+   },
+   "bn-zh": {
+    "chrf": 23.77
+   },
+   "bs-en": {
+    "chrf": 61.46
+   },
+   "bs-zh": {
+    "chrf": 30.46
+   },
+   "ca-en": {
+    "chrf": 63.89
+   },
+   "ca-zh": {
+    "chrf": 29.57
+   },
+   "ceb-en": {
+    "chrf": 62.33
+   },
+   "ceb-zh": {
+    "chrf": 28.13
+   },
+   "cs-en": {
+    "chrf": 59.53
+   },
+   "cs-zh": {
+    "chrf": 28.71
+   },
+   "cy-en": {
+    "chrf": 68.65
+   },
+   "cy-zh": {
+    "chrf": 29.43
+   },
+   "da-en": {
+    "chrf": 66.32
+   },
+   "da-zh": {
+    "chrf": 31.28
+   },
+   "de-en": {
+    "chrf": 61.06
+   },
+   "de-zh": {
+    "chrf": 29.26
+   },
+   "el-en": {
+    "chrf": 55.89
+   },
+   "el-zh": {
+    "chrf": 25.84
+   },
+   "en-af": {
+    "chrf": 56.63
+   },
+   "en-ar": {
+    "chrf": 41.45
+   },
+   "en-az": {
+    "chrf": 37.56
+   },
+   "en-be": {
+    "chrf": 34.36
+   },
+   "en-bg": {
+    "chrf": 52.77
+   },
+   "en-bn": {
+    "chrf": 41.19
+   },
+   "en-bs": {
+    "chrf": 48.99
+   },
+   "en-ca": {
+    "chrf": 58.14
+   },
+   "en-ceb": {
+    "chrf": 56.63
+   },
+   "en-cs": {
+    "chrf": 45.88
+   },
+   "en-cy": {
+    "chrf": 58.05
+   },
+   "en-da": {
+    "chrf": 54.46
+   },
+   "en-de": {
+    "chrf": 52.05
+   },
+   "en-el": {
+    "chrf": 42.48
+   },
+   "en-es": {
+    "chrf": 51.03
+   },
+   "en-et": {
+    "chrf": 46.11
+   },
+   "en-eu": {
+    "chrf": 42.88
+   },
+   "en-fa": {
+    "chrf": 41.82
+   },
+   "en-fi": {
+    "chrf": 39.71
+   },
+   "en-fr": {
+    "chrf": 60.14
+   },
+   "en-gl": {
+    "chrf": 54.06
+   },
+   "en-gu": {
+    "chrf": 41.14
+   },
+   "en-he": {
+    "chrf": 40.73
+   },
+   "en-hi": {
+    "chrf": 47.66
+   },
+   "en-hr": {
+    "chrf": 48.0
+   },
+   "en-hu": {
+    "chrf": 41.84
+   },
+   "en-id": {
+    "chrf": 60.22
+   },
+   "en-is": {
+    "chrf": 41.44
+   },
+   "en-it": {
+    "chrf": 50.69
+   },
+   "en-ja": {
+    "chrf": 30.88
+   },
+   "en-ka": {
+    "chrf": 41.98
+   },
+   "en-kk": {
+    "chrf": 45.91
+   },
+   "en-km": {
+    "chrf": 41.96
+   },
+   "en-ko": {
+    "chrf": 25.24
+   },
+   "en-lo": {
+    "chrf": 47.38
+   },
+   "en-lt": {
+    "chrf": 43.95
+   },
+   "en-lv": {
+    "chrf": 44.9
+   },
+   "en-mk": {
+    "chrf": 52.48
+   },
+   "en-mn": {
+    "chrf": 38.1
+   },
+   "en-mr": {
+    "chrf": 41.26
+   },
+   "en-ms": {
+    "chrf": 59.81
+   },
+   "en-mt": {
+    "chrf": 58.03
+   },
+   "en-my": {
+    "chrf": 43.68
+   },
+   "en-nb": {
+    "chrf": 50.16
+   },
+   "en-ne": {
+    "chrf": 38.14
+   },
+   "en-nl": {
+    "chrf": 48.55
+   },
+   "en-pa": {
+    "chrf": 39.81
+   },
+   "en-pl": {
+    "chrf": 40.57
+   },
+   "en-pt": {
+    "chrf": 62.44
+   },
+   "en-ro": {
+    "chrf": 50.39
+   },
+   "en-ru": {
+    "chrf": 45.29
+   },
+   "en-sk": {
+    "chrf": 46.09
+   },
+   "en-sl": {
+    "chrf": 45.3
+   },
+   "en-sq": {
+    "chrf": 50.76
+   },
+   "en-sr": {
+    "chrf": 47.39
+   },
+   "en-sv": {
+    "chrf": 51.41
+   },
+   "en-sw": {
+    "chrf": 52.51
+   },
+   "en-ta": {
+    "chrf": 44.25
+   },
+   "en-te": {
+    "chrf": 43.96
+   },
+   "en-th": {
+    "chrf": 48.34
+   },
+   "en-tl": {
+    "chrf": 55.71
+   },
+   "en-tr": {
+    "chrf": 47.09
+   },
+   "en-ug": {
+    "chrf": 41.71
+   },
+   "en-uk": {
+    "chrf": 44.83
+   },
+   "en-ur": {
+    "chrf": 42.53
+   },
+   "en-uz": {
+    "chrf": 44.93
+   },
+   "en-vi": {
+    "chrf": 52.21
+   },
+   "en-yue": {
+    "chrf": 22.2
+   },
+   "en-zh": {
+    "chrf": 34.5
+   },
+   "es-en": {
+    "chrf": 54.85
+   },
+   "es-zh": {
+    "chrf": 27.5
+   },
+   "et-en": {
+    "chrf": 56.01
+   },
+   "et-zh": {
+    "chrf": 26.88
+   },
+   "eu-en": {
+    "chrf": 51.33
+   },
+   "eu-zh": {
+    "chrf": 26.18
+   },
+   "fa-en": {
+    "chrf": 53.07
+   },
+   "fa-zh": {
+    "chrf": 25.59
+   },
+   "fi-en": {
+    "chrf": 51.98
+   },
+   "fi-zh": {
+    "chrf": 26.46
+   },
+   "fr-en": {
+    "chrf": 61.72
+   },
+   "fr-zh": {
+    "chrf": 29.79
+   },
+   "gl-en": {
+    "chrf": 61.74
+   },
+   "gl-zh": {
+    "chrf": 29.46
+   },
+   "gu-en": {
+    "chrf": 55.83
+   },
+   "gu-zh": {
+    "chrf": 26.35
+   },
+   "he-en": {
+    "chrf": 56.05
+   },
+   "he-zh": {
+    "chrf": 25.67
+   },
+   "hi-en": {
+    "chrf": 59.27
+   },
+   "hi-zh": {
+    "chrf": 26.62
+   },
+   "hr-en": {
+    "chrf": 57.86
+   },
+   "hr-zh": {
+    "chrf": 29.03
+   },
+   "hu-en": {
+    "chrf": 54.62
+   },
+   "hu-zh": {
+    "chrf": 28.05
+   },
+   "id-en": {
+    "chrf": 59.95
+   },
+   "id-zh": {
+    "chrf": 30.2
+   },
+   "is-en": {
+    "chrf": 51.18
+   },
+   "is-zh": {
+    "chrf": 25.3
+   },
+   "it-en": {
+    "chrf": 55.76
+   },
+   "it-zh": {
+    "chrf": 28.35
+   },
+   "ja-en": {
+    "chrf": 49.5
+   },
+   "ja-zh": {
+    "chrf": 25.51
+   },
+   "ka-en": {
+    "chrf": 50.48
+   },
+   "ka-zh": {
+    "chrf": 26.26
+   },
+   "kk-en": {
+    "chrf": 53.69
+   },
+   "kk-zh": {
+    "chrf": 27.34
+   },
+   "km-en": {
+    "chrf": 54.09
+   },
+   "km-zh": {
+    "chrf": 25.06
+   },
+   "ko-en": {
+    "chrf": 51.15
+   },
+   "ko-zh": {
+    "chrf": 25.01
+   },
+   "lo-en": {
+    "chrf": 55.24
+   },
+   "lo-zh": {
+    "chrf": 26.72
+   },
+   "lt-en": {
+    "chrf": 53.6
+   },
+   "lt-zh": {
+    "chrf": 28.09
+   },
+   "lv-en": {
+    "chrf": 55.34
+   },
+   "lv-zh": {
+    "chrf": 27.5
+   },
+   "mk-en": {
+    "chrf": 60.67
+   },
+   "mk-zh": {
+    "chrf": 30.54
+   },
+   "mn-en": {
+    "chrf": 48.55
+   },
+   "mn-zh": {
+    "chrf": 24.31
+   },
+   "mr-en": {
+    "chrf": 55.32
+   },
+   "mr-zh": {
+    "chrf": 24.77
+   },
+   "ms-en": {
+    "chrf": 60.34
+   },
+   "ms-zh": {
+    "chrf": 29.23
+   },
+   "mt-en": {
+    "chrf": 71.13
+   },
+   "mt-zh": {
+    "chrf": 30.66
+   },
+   "my-en": {
+    "chrf": 48.45
+   },
+   "my-zh": {
+    "chrf": 21.49
+   },
+   "nb-en": {
+    "chrf": 63.16
+   },
+   "nb-zh": {
+    "chrf": 29.75
+   },
+   "ne-en": {
+    "chrf": 58.0
+   },
+   "ne-zh": {
+    "chrf": 26.76
+   },
+   "nl-en": {
+    "chrf": 56.35
+   },
+   "nl-zh": {
+    "chrf": 27.88
+   },
+   "pa-en": {
+    "chrf": 55.36
+   },
+   "pa-zh": {
+    "chrf": 24.8
+   },
+   "pl-en": {
+    "chrf": 52.76
+   },
+   "pl-zh": {
+    "chrf": 25.97
+   },
+   "pt-en": {
+    "chrf": 65.26
+   },
+   "pt-zh": {
+    "chrf": 29.5
+   },
+   "ro-en": {
+    "chrf": 63.26
+   },
+   "ro-zh": {
+    "chrf": 29.95
+   },
+   "ru-en": {
+    "chrf": 56.92
+   },
+   "ru-zh": {
+    "chrf": 28.49
+   },
+   "sk-en": {
+    "chrf": 58.04
+   },
+   "sk-zh": {
+    "chrf": 27.91
+   },
+   "sl-en": {
+    "chrf": 55.54
+   },
+   "sl-zh": {
+    "chrf": 27.86
+   },
+   "sq-en": {
+    "chrf": 60.92
+   },
+   "sq-zh": {
+    "chrf": 29.58
+   },
+   "sr-en": {
+    "chrf": 59.15
+   },
+   "sr-zh": {
+    "chrf": 28.42
+   },
+   "sv-en": {
+    "chrf": 64.25
+   },
+   "sv-zh": {
+    "chrf": 29.64
+   },
+   "sw-en": {
+    "chrf": 58.98
+   },
+   "sw-zh": {
+    "chrf": 26.12
+   },
+   "ta-en": {
+    "chrf": 50.61
+   },
+   "ta-zh": {
+    "chrf": 22.25
+   },
+   "te-en": {
+    "chrf": 53.88
+   },
+   "te-zh": {
+    "chrf": 24.68
+   },
+   "th-en": {
+    "chrf": 51.7
+   },
+   "th-zh": {
+    "chrf": 25.87
+   },
+   "tl-en": {
+    "chrf": 61.82
+   },
+   "tl-zh": {
+    "chrf": 27.55
+   },
+   "tr-en": {
+    "chrf": 56.35
+   },
+   "tr-zh": {
+    "chrf": 27.48
+   },
+   "ug-en": {
+    "chrf": 45.74
+   },
+   "ug-zh": {
+    "chrf": 24.4
+   },
+   "uk-en": {
+    "chrf": 57.28
+   },
+   "uk-zh": {
+    "chrf": 27.5
+   },
+   "ur-en": {
+    "chrf": 54.7
+   },
+   "ur-zh": {
+    "chrf": 23.78
+   },
+   "uz-en": {
+    "chrf": 53.33
+   },
+   "uz-zh": {
+    "chrf": 27.09
+   },
+   "vi-en": {
+    "chrf": 55.22
+   },
+   "vi-zh": {
+    "chrf": 28.67
+   },
+   "yue-en": {
+    "chrf": 51.98
+   },
+   "yue-zh": {
+    "chrf": 39.94
+   },
+   "zh-af": {
+    "chrf": 42.44
+   },
+   "zh-ar": {
+    "chrf": 34.88
+   },
+   "zh-az": {
+    "chrf": 34.37
+   },
+   "zh-be": {
+    "chrf": 30.94
+   },
+   "zh-bg": {
+    "chrf": 41.89
+   },
+   "zh-bn": {
+    "chrf": 33.87
+   },
+   "zh-bs": {
+    "chrf": 40.15
+   },
+   "zh-ca": {
+    "chrf": 44.02
+   },
+   "zh-ceb": {
+    "chrf": 44.47
+   },
+   "zh-cs": {
+    "chrf": 36.11
+   },
+   "zh-cy": {
+    "chrf": 41.17
+   },
+   "zh-da": {
+    "chrf": 40.39
+   },
+   "zh-de": {
+    "chrf": 42.15
+   },
+   "zh-el": {
+    "chrf": 34.07
+   },
+   "zh-en": {
+    "chrf": 53.1
+   },
+   "zh-es": {
+    "chrf": 42.68
+   },
+   "zh-et": {
+    "chrf": 36.37
+   },
+   "zh-eu": {
+    "chrf": 37.09
+   },
+   "zh-fa": {
+    "chrf": 36.3
+   },
+   "zh-fi": {
+    "chrf": 34.59
+   },
+   "zh-fr": {
+    "chrf": 46.59
+   },
+   "zh-gl": {
+    "chrf": 43.58
+   },
+   "zh-gu": {
+    "chrf": 31.97
+   },
+   "zh-he": {
+    "chrf": 32.47
+   },
+   "zh-hi": {
+    "chrf": 37.66
+   },
+   "zh-hr": {
+    "chrf": 39.96
+   },
+   "zh-hu": {
+    "chrf": 36.19
+   },
+   "zh-id": {
+    "chrf": 47.55
+   },
+   "zh-is": {
+    "chrf": 33.77
+   },
+   "zh-it": {
+    "chrf": 42.68
+   },
+   "zh-ja": {
+    "chrf": 26.93
+   },
+   "zh-ka": {
+    "chrf": 37.41
+   },
+   "zh-kk": {
+    "chrf": 39.67
+   },
+   "zh-km": {
+    "chrf": 34.39
+   },
+   "zh-ko": {
+    "chrf": 22.36
+   },
+   "zh-lo": {
+    "chrf": 39.07
+   },
+   "zh-lt": {
+    "chrf": 38.04
+   },
+   "zh-lv": {
+    "chrf": 38.01
+   },
+   "zh-mk": {
+    "chrf": 42.35
+   },
+   "zh-mn": {
+    "chrf": 33.93
+   },
+   "zh-mr": {
+    "chrf": 34.09
+   },
+   "zh-ms": {
+    "chrf": 46.93
+   },
+   "zh-mt": {
+    "chrf": 39.69
+   },
+   "zh-my": {
+    "chrf": 31.6
+   },
+   "zh-nb": {
+    "chrf": 38.31
+   },
+   "zh-ne": {
+    "chrf": 30.52
+   },
+   "zh-nl": {
+    "chrf": 41.32
+   },
+   "zh-pa": {
+    "chrf": 32.25
+   },
+   "zh-pl": {
+    "chrf": 35.63
+   },
+   "zh-pt": {
+    "chrf": 45.93
+   },
+   "zh-ro": {
+    "chrf": 39.44
+   },
+   "zh-ru": {
+    "chrf": 38.6
+   },
+   "zh-sk": {
+    "chrf": 35.83
+   },
+   "zh-sl": {
+    "chrf": 38.06
+   },
+   "zh-sq": {
+    "chrf": 41.8
+   },
+   "zh-sr": {
+    "chrf": 37.77
+   },
+   "zh-sv": {
+    "chrf": 39.1
+   },
+   "zh-sw": {
+    "chrf": 41.06
+   },
+   "zh-ta": {
+    "chrf": 35.84
+   },
+   "zh-te": {
+    "chrf": 33.31
+   },
+   "zh-th": {
+    "chrf": 43.35
+   },
+   "zh-tl": {
+    "chrf": 44.76
+   },
+   "zh-tr": {
+    "chrf": 38.96
+   },
+   "zh-ug": {
+    "chrf": 39.76
+   },
+   "zh-uk": {
+    "chrf": 36.99
+   },
+   "zh-ur": {
+    "chrf": 36.31
+   },
+   "zh-uz": {
+    "chrf": 38.11
+   },
+   "zh-vi": {
+    "chrf": 44.81
+   },
+   "zh-yue": {
+    "chrf": 25.84
+   }
+  },
+  "b1": {
+   "af-en": {
+    "chrf": 70.76
+   },
+   "af-zh": {
+    "chrf": 30.95
+   },
+   "ar-en": {
+    "chrf": 57.98
+   },
+   "ar-zh": {
+    "chrf": 27.84
+   },
+   "az-en": {
+    "chrf": 47.0
+   },
+   "az-zh": {
+    "chrf": 25.34
+   },
+   "be-en": {
+    "chrf": 46.88
+   },
+   "be-zh": {
+    "chrf": 24.19
+   },
+   "bg-en": {
+    "chrf": 60.65
+   },
+   "bg-zh": {
+    "chrf": 30.08
+   },
+   "bn-en": {
+    "chrf": 54.21
+   },
+   "bn-zh": {
+    "chrf": 24.49
+   },
+   "bs-en": {
+    "chrf": 62.22
+   },
+   "bs-zh": {
+    "chrf": 31.19
+   },
+   "ca-en": {
+    "chrf": 59.84
+   },
+   "ca-zh": {
+    "chrf": 29.29
+   },
+   "ceb-en": {
+    "chrf": 56.41
+   },
+   "ceb-zh": {
+    "chrf": 27.11
+   },
+   "cs-en": {
+    "chrf": 60.93
+   },
+   "cs-zh": {
+    "chrf": 30.6
+   },
+   "cy-en": {
+    "chrf": 68.65
+   },
+   "cy-zh": {
+    "chrf": 29.94
+   },
+   "da-en": {
+    "chrf": 66.3
+   },
+   "da-zh": {
+    "chrf": 32.84
+   },
+   "de-en": {
+    "chrf": 64.02
+   },
+   "de-zh": {
+    "chrf": 32.0
+   },
+   "el-en": {
+    "chrf": 57.1
+   },
+   "el-zh": {
+    "chrf": 28.3
+   },
+   "en-af": {
+    "chrf": 56.46
+   },
+   "en-ar": {
+    "chrf": 51.18
+   },
+   "en-az": {
+    "chrf": 41.06
+   },
+   "en-be": {
+    "chrf": 40.47
+   },
+   "en-bg": {
+    "chrf": 59.97
+   },
+   "en-bn": {
+    "chrf": 44.53
+   },
+   "en-bs": {
+    "chrf": 54.88
+   },
+   "en-ca": {
+    "chrf": 62.48
+   },
+   "en-ceb": {
+    "chrf": 59.43
+   },
+   "en-cs": {
+    "chrf": 52.85
+   },
+   "en-cy": {
+    "chrf": 56.15
+   },
+   "en-da": {
+    "chrf": 61.55
+   },
+   "en-de": {
+    "chrf": 60.25
+   },
+   "en-el": {
+    "chrf": 49.71
+   },
+   "en-es": {
+    "chrf": 53.77
+   },
+   "en-et": {
+    "chrf": 44.91
+   },
+   "en-eu": {
+    "chrf": 41.98
+   },
+   "en-fa": {
+    "chrf": 48.09
+   },
+   "en-fi": {
+    "chrf": 50.68
+   },
+   "en-fr": {
+    "chrf": 65.58
+   },
+   "en-gl": {
+    "chrf": 57.22
+   },
+   "en-gu": {
+    "chrf": 42.13
+   },
+   "en-he": {
+    "chrf": 50.09
+   },
+   "en-hi": {
+    "chrf": 52.6
+   },
+   "en-hr": {
+    "chrf": 53.79
+   },
+   "en-hu": {
+    "chrf": 49.82
+   },
+   "en-id": {
+    "chrf": 66.7
+   },
+   "en-is": {
+    "chrf": 49.2
+   },
+   "en-it": {
+    "chrf": 55.13
+   },
+   "en-ja": {
+    "chrf": 38.58
+   },
+   "en-ka": {
+    "chrf": 44.73
+   },
+   "en-kk": {
+    "chrf": 51.57
+   },
+   "en-km": {
+    "chrf": 42.48
+   },
+   "en-ko": {
+    "chrf": 33.03
+   },
+   "en-lo": {
+    "chrf": 46.8
+   },
+   "en-lt": {
+    "chrf": 44.72
+   },
+   "en-lv": {
+    "chrf": 44.54
+   },
+   "en-mk": {
+    "chrf": 55.01
+   },
+   "en-mn": {
+    "chrf": 44.62
+   },
+   "en-mr": {
+    "chrf": 42.01
+   },
+   "en-ms": {
+    "chrf": 64.88
+   },
+   "en-mt": {
+    "chrf": 56.19
+   },
+   "en-my": {
+    "chrf": 43.39
+   },
+   "en-nb": {
+    "chrf": 56.18
+   },
+   "en-ne": {
+    "chrf": 47.56
+   },
+   "en-nl": {
+    "chrf": 54.64
+   },
+   "en-pa": {
+    "chrf": 45.65
+   },
+   "en-pl": {
+    "chrf": 47.92
+   },
+   "en-pt": {
+    "chrf": 67.57
+   },
+   "en-ro": {
+    "chrf": 61.91
+   },
+   "en-ru": {
+    "chrf": 52.28
+   },
+   "en-sk": {
+    "chrf": 52.72
+   },
+   "en-sl": {
+    "chrf": 46.87
+   },
+   "en-sq": {
+    "chrf": 56.81
+   },
+   "en-sr": {
+    "chrf": 54.26
+   },
+   "en-sv": {
+    "chrf": 62.2
+   },
+   "en-sw": {
+    "chrf": 50.4
+   },
+   "en-ta": {
+    "chrf": 48.82
+   },
+   "en-te": {
+    "chrf": 45.05
+   },
+   "en-th": {
+    "chrf": 55.28
+   },
+   "en-tl": {
+    "chrf": 59.93
+   },
+   "en-tr": {
+    "chrf": 54.18
+   },
+   "en-ug": {
+    "chrf": 44.1
+   },
+   "en-uk": {
+    "chrf": 51.99
+   },
+   "en-ur": {
+    "chrf": 46.74
+   },
+   "en-uz": {
+    "chrf": 47.71
+   },
+   "en-vi": {
+    "chrf": 57.47
+   },
+   "en-yue": {
+    "chrf": 22.82
+   },
+   "en-zh": {
+    "chrf": 35.45
+   },
+   "es-en": {
+    "chrf": 56.15
+   },
+   "es-zh": {
+    "chrf": 28.26
+   },
+   "et-en": {
+    "chrf": 56.23
+   },
+   "et-zh": {
+    "chrf": 28.22
+   },
+   "eu-en": {
+    "chrf": 51.7
+   },
+   "eu-zh": {
+    "chrf": 26.55
+   },
+   "fa-en": {
+    "chrf": 55.89
+   },
+   "fa-zh": {
+    "chrf": 27.77
+   },
+   "fi-en": {
+    "chrf": 52.61
+   },
+   "fi-zh": {
+    "chrf": 26.77
+   },
+   "fr-en": {
+    "chrf": 62.61
+   },
+   "fr-zh": {
+    "chrf": 30.97
+   },
+   "gl-en": {
+    "chrf": 61.66
+   },
+   "gl-zh": {
+    "chrf": 30.83
+   },
+   "gu-en": {
+    "chrf": 56.49
+   },
+   "gu-zh": {
+    "chrf": 26.9
+   },
+   "he-en": {
+    "chrf": 58.47
+   },
+   "he-zh": {
+    "chrf": 27.5
+   },
+   "hi-en": {
+    "chrf": 60.72
+   },
+   "hi-zh": {
+    "chrf": 28.83
+   },
+   "hr-en": {
+    "chrf": 58.95
+   },
+   "hr-zh": {
+    "chrf": 30.43
+   },
+   "hu-en": {
+    "chrf": 55.51
+   },
+   "hu-zh": {
+    "chrf": 29.48
+   },
+   "id-en": {
+    "chrf": 62.05
+   },
+   "id-zh": {
+    "chrf": 32.24
+   },
+   "is-en": {
+    "chrf": 54.22
+   },
+   "is-zh": {
+    "chrf": 27.52
+   },
+   "it-en": {
+    "chrf": 57.63
+   },
+   "it-zh": {
+    "chrf": 29.93
+   },
+   "ja-en": {
+    "chrf": 52.43
+   },
+   "ja-zh": {
+    "chrf": 27.93
+   },
+   "ka-en": {
+    "chrf": 48.42
+   },
+   "ka-zh": {
+    "chrf": 25.51
+   },
+   "kk-en": {
+    "chrf": 54.76
+   },
+   "kk-zh": {
+    "chrf": 27.97
+   },
+   "km-en": {
+    "chrf": 54.6
+   },
+   "km-zh": {
+    "chrf": 25.98
+   },
+   "ko-en": {
+    "chrf": 52.39
+   },
+   "ko-zh": {
+    "chrf": 27.59
+   },
+   "lo-en": {
+    "chrf": 55.93
+   },
+   "lo-zh": {
+    "chrf": 27.13
+   },
+   "lt-en": {
+    "chrf": 54.26
+   },
+   "lt-zh": {
+    "chrf": 28.82
+   },
+   "lv-en": {
+    "chrf": 55.49
+   },
+   "lv-zh": {
+    "chrf": 28.08
+   },
+   "mk-en": {
+    "chrf": 62.43
+   },
+   "mk-zh": {
+    "chrf": 31.24
+   },
+   "mn-en": {
+    "chrf": 49.53
+   },
+   "mn-zh": {
+    "chrf": 25.54
+   },
+   "mr-en": {
+    "chrf": 55.69
+   },
+   "mr-zh": {
+    "chrf": 26.08
+   },
+   "ms-en": {
+    "chrf": 62.13
+   },
+   "ms-zh": {
+    "chrf": 31.37
+   },
+   "mt-en": {
+    "chrf": 71.37
+   },
+   "mt-zh": {
+    "chrf": 31.76
+   },
+   "my-en": {
+    "chrf": 47.67
+   },
+   "my-zh": {
+    "chrf": 21.79
+   },
+   "nb-en": {
+    "chrf": 63.45
+   },
+   "nb-zh": {
+    "chrf": 30.31
+   },
+   "ne-en": {
+    "chrf": 56.63
+   },
+   "ne-zh": {
+    "chrf": 28.08
+   },
+   "nl-en": {
+    "chrf": 56.77
+   },
+   "nl-zh": {
+    "chrf": 28.87
+   },
+   "pa-en": {
+    "chrf": 53.18
+   },
+   "pa-zh": {
+    "chrf": 24.91
+   },
+   "pl-en": {
+    "chrf": 53.79
+   },
+   "pl-zh": {
+    "chrf": 28.1
+   },
+   "pt-en": {
+    "chrf": 65.77
+   },
+   "pt-zh": {
+    "chrf": 31.93
+   },
+   "ro-en": {
+    "chrf": 64.37
+   },
+   "ro-zh": {
+    "chrf": 31.64
+   },
+   "ru-en": {
+    "chrf": 57.46
+   },
+   "ru-zh": {
+    "chrf": 30.18
+   },
+   "sk-en": {
+    "chrf": 59.29
+   },
+   "sk-zh": {
+    "chrf": 29.93
+   },
+   "sl-en": {
+    "chrf": 55.93
+   },
+   "sl-zh": {
+    "chrf": 29.17
+   },
+   "sq-en": {
+    "chrf": 56.46
+   },
+   "sq-zh": {
+    "chrf": 29.09
+   },
+   "sr-en": {
+    "chrf": 58.98
+   },
+   "sr-zh": {
+    "chrf": 30.01
+   },
+   "sv-en": {
+    "chrf": 64.57
+   },
+   "sv-zh": {
+    "chrf": 30.62
+   },
+   "sw-en": {
+    "chrf": 59.74
+   },
+   "sw-zh": {
+    "chrf": 27.42
+   },
+   "ta-en": {
+    "chrf": 52.16
+   },
+   "ta-zh": {
+    "chrf": 23.69
+   },
+   "te-en": {
+    "chrf": 54.96
+   },
+   "te-zh": {
+    "chrf": 25.54
+   },
+   "th-en": {
+    "chrf": 53.83
+   },
+   "th-zh": {
+    "chrf": 28.93
+   },
+   "tl-en": {
+    "chrf": 62.45
+   },
+   "tl-zh": {
+    "chrf": 29.55
+   },
+   "tr-en": {
+    "chrf": 57.06
+   },
+   "tr-zh": {
+    "chrf": 29.52
+   },
+   "ug-en": {
+    "chrf": 47.48
+   },
+   "ug-zh": {
+    "chrf": 25.26
+   },
+   "uk-en": {
+    "chrf": 59.07
+   },
+   "uk-zh": {
+    "chrf": 29.73
+   },
+   "ur-en": {
+    "chrf": 56.29
+   },
+   "ur-zh": {
+    "chrf": 26.02
+   },
+   "uz-en": {
+    "chrf": 51.85
+   },
+   "uz-zh": {
+    "chrf": 27.13
+   },
+   "vi-en": {
+    "chrf": 57.04
+   },
+   "vi-zh": {
+    "chrf": 30.67
+   },
+   "yue-en": {
+    "chrf": 52.77
+   },
+   "yue-zh": {
+    "chrf": 40.0
+   },
+   "zh-af": {
+    "chrf": 42.71
+   },
+   "zh-ar": {
+    "chrf": 40.46
+   },
+   "zh-az": {
+    "chrf": 37.28
+   },
+   "zh-be": {
+    "chrf": 36.47
+   },
+   "zh-bg": {
+    "chrf": 47.72
+   },
+   "zh-bn": {
+    "chrf": 36.59
+   },
+   "zh-bs": {
+    "chrf": 42.08
+   },
+   "zh-ca": {
+    "chrf": 48.16
+   },
+   "zh-ceb": {
+    "chrf": 47.36
+   },
+   "zh-cs": {
+    "chrf": 41.44
+   },
+   "zh-cy": {
+    "chrf": 41.27
+   },
+   "zh-da": {
+    "chrf": 45.03
+   },
+   "zh-de": {
+    "chrf": 46.95
+   },
+   "zh-el": {
+    "chrf": 39.45
+   },
+   "zh-en": {
+    "chrf": 54.08
+   },
+   "zh-es": {
+    "chrf": 45.06
+   },
+   "zh-et": {
+    "chrf": 37.34
+   },
+   "zh-eu": {
+    "chrf": 36.28
+   },
+   "zh-fa": {
+    "chrf": 40.57
+   },
+   "zh-fi": {
+    "chrf": 42.79
+   },
+   "zh-fr": {
+    "chrf": 50.94
+   },
+   "zh-gl": {
+    "chrf": 45.49
+   },
+   "zh-gu": {
+    "chrf": 34.52
+   },
+   "zh-he": {
+    "chrf": 39.51
+   },
+   "zh-hi": {
+    "chrf": 41.51
+   },
+   "zh-hr": {
+    "chrf": 43.83
+   },
+   "zh-hu": {
+    "chrf": 43.29
+   },
+   "zh-id": {
+    "chrf": 53.06
+   },
+   "zh-is": {
+    "chrf": 40.31
+   },
+   "zh-it": {
+    "chrf": 46.35
+   },
+   "zh-ja": {
+    "chrf": 31.96
+   },
+   "zh-ka": {
+    "chrf": 39.85
+   },
+   "zh-kk": {
+    "chrf": 43.47
+   },
+   "zh-km": {
+    "chrf": 36.46
+   },
+   "zh-ko": {
+    "chrf": 27.04
+   },
+   "zh-lo": {
+    "chrf": 39.05
+   },
+   "zh-lt": {
+    "chrf": 37.97
+   },
+   "zh-lv": {
+    "chrf": 37.45
+   },
+   "zh-mk": {
+    "chrf": 44.19
+   },
+   "zh-mn": {
+    "chrf": 39.34
+   },
+   "zh-mr": {
+    "chrf": 34.88
+   },
+   "zh-ms": {
+    "chrf": 51.19
+   },
+   "zh-mt": {
+    "chrf": 39.31
+   },
+   "zh-my": {
+    "chrf": 37.33
+   },
+   "zh-nb": {
+    "chrf": 43.32
+   },
+   "zh-ne": {
+    "chrf": 38.05
+   },
+   "zh-nl": {
+    "chrf": 46.01
+   },
+   "zh-pa": {
+    "chrf": 35.65
+   },
+   "zh-pl": {
+    "chrf": 40.78
+   },
+   "zh-pt": {
+    "chrf": 50.23
+   },
+   "zh-ro": {
+    "chrf": 48.02
+   },
+   "zh-ru": {
+    "chrf": 42.77
+   },
+   "zh-sk": {
+    "chrf": 41.13
+   },
+   "zh-sl": {
+    "chrf": 38.29
+   },
+   "zh-sq": {
+    "chrf": 44.68
+   },
+   "zh-sr": {
+    "chrf": 42.83
+   },
+   "zh-sv": {
+    "chrf": 46.04
+   },
+   "zh-sw": {
+    "chrf": 40.68
+   },
+   "zh-ta": {
+    "chrf": 40.91
+   },
+   "zh-te": {
+    "chrf": 36.15
+   },
+   "zh-th": {
+    "chrf": 47.92
+   },
+   "zh-tl": {
+    "chrf": 48.26
+   },
+   "zh-tr": {
+    "chrf": 43.72
+   },
+   "zh-ug": {
+    "chrf": 41.61
+   },
+   "zh-uk": {
+    "chrf": 41.69
+   },
+   "zh-ur": {
+    "chrf": 38.99
+   },
+   "zh-uz": {
+    "chrf": 40.51
+   },
+   "zh-vi": {
+    "chrf": 49.05
+   },
+   "zh-yue": {
+    "chrf": 25.52
+   }
+  }
+ },
+ "summary": {
+  "nllb600": {
+   "en-centric": {
+    "chrf": 55.52
+   },
+   "non-en": {
+    "chrf": 31.78
+   }
+  },
+  "t5g7": {
+   "en-centric": {
+    "chrf": 51.55
+   },
+   "non-en": {
+    "chrf": 32.71
+   }
+  },
+  "b1": {
+   "en-centric": {
+    "chrf": 54.12
+   },
+   "non-en": {
+    "chrf": 35.11
+   }
+  }
+ },
+ "groups": {
+  "af-en": "en-centric",
+  "af-zh": "non-en",
+  "ar-en": "en-centric",
+  "ar-zh": "non-en",
+  "az-en": "en-centric",
+  "az-zh": "non-en",
+  "be-en": "en-centric",
+  "be-zh": "non-en",
+  "bg-en": "en-centric",
+  "bg-zh": "non-en",
+  "bn-en": "en-centric",
+  "bn-zh": "non-en",
+  "bs-en": "en-centric",
+  "bs-zh": "non-en",
+  "ca-en": "en-centric",
+  "ca-zh": "non-en",
+  "ceb-en": "en-centric",
+  "ceb-zh": "non-en",
+  "cs-en": "en-centric",
+  "cs-zh": "non-en",
+  "cy-en": "en-centric",
+  "cy-zh": "non-en",
+  "da-en": "en-centric",
+  "da-zh": "non-en",
+  "de-en": "en-centric",
+  "de-zh": "non-en",
+  "el-en": "en-centric",
+  "el-zh": "non-en",
+  "en-af": "en-centric",
+  "en-ar": "en-centric",
+  "en-az": "en-centric",
+  "en-be": "en-centric",
+  "en-bg": "en-centric",
+  "en-bn": "en-centric",
+  "en-bs": "en-centric",
+  "en-ca": "en-centric",
+  "en-ceb": "en-centric",
+  "en-cs": "en-centric",
+  "en-cy": "en-centric",
+  "en-da": "en-centric",
+  "en-de": "en-centric",
+  "en-el": "en-centric",
+  "en-es": "en-centric",
+  "en-et": "en-centric",
+  "en-eu": "en-centric",
+  "en-fa": "en-centric",
+  "en-fi": "en-centric",
+  "en-fr": "en-centric",
+  "en-gl": "en-centric",
+  "en-gu": "en-centric",
+  "en-he": "en-centric",
+  "en-hi": "en-centric",
+  "en-hr": "en-centric",
+  "en-hu": "en-centric",
+  "en-id": "en-centric",
+  "en-is": "en-centric",
+  "en-it": "en-centric",
+  "en-ja": "en-centric",
+  "en-ka": "en-centric",
+  "en-kk": "en-centric",
+  "en-km": "en-centric",
+  "en-ko": "en-centric",
+  "en-lo": "en-centric",
+  "en-lt": "en-centric",
+  "en-lv": "en-centric",
+  "en-mk": "en-centric",
+  "en-mn": "en-centric",
+  "en-mr": "en-centric",
+  "en-ms": "en-centric",
+  "en-mt": "en-centric",
+  "en-my": "en-centric",
+  "en-nb": "en-centric",
+  "en-ne": "en-centric",
+  "en-nl": "en-centric",
+  "en-pa": "en-centric",
+  "en-pl": "en-centric",
+  "en-pt": "en-centric",
+  "en-ro": "en-centric",
+  "en-ru": "en-centric",
+  "en-sk": "en-centric",
+  "en-sl": "en-centric",
+  "en-sq": "en-centric",
+  "en-sr": "en-centric",
+  "en-sv": "en-centric",
+  "en-sw": "en-centric",
+  "en-ta": "en-centric",
+  "en-te": "en-centric",
+  "en-th": "en-centric",
+  "en-tl": "en-centric",
+  "en-tr": "en-centric",
+  "en-ug": "en-centric",
+  "en-uk": "en-centric",
+  "en-ur": "en-centric",
+  "en-uz": "en-centric",
+  "en-vi": "en-centric",
+  "en-yue": "en-centric",
+  "en-zh": "en-centric",
+  "es-en": "en-centric",
+  "es-zh": "non-en",
+  "et-en": "en-centric",
+  "et-zh": "non-en",
+  "eu-en": "en-centric",
+  "eu-zh": "non-en",
+  "fa-en": "en-centric",
+  "fa-zh": "non-en",
+  "fi-en": "en-centric",
+  "fi-zh": "non-en",
+  "fr-en": "en-centric",
+  "fr-zh": "non-en",
+  "gl-en": "en-centric",
+  "gl-zh": "non-en",
+  "gu-en": "en-centric",
+  "gu-zh": "non-en",
+  "he-en": "en-centric",
+  "he-zh": "non-en",
+  "hi-en": "en-centric",
+  "hi-zh": "non-en",
+  "hr-en": "en-centric",
+  "hr-zh": "non-en",
+  "hu-en": "en-centric",
+  "hu-zh": "non-en",
+  "id-en": "en-centric",
+  "id-zh": "non-en",
+  "is-en": "en-centric",
+  "is-zh": "non-en",
+  "it-en": "en-centric",
+  "it-zh": "non-en",
+  "ja-en": "en-centric",
+  "ja-zh": "non-en",
+  "ka-en": "en-centric",
+  "ka-zh": "non-en",
+  "kk-en": "en-centric",
+  "kk-zh": "non-en",
+  "km-en": "en-centric",
+  "km-zh": "non-en",
+  "ko-en": "en-centric",
+  "ko-zh": "non-en",
+  "lo-en": "en-centric",
+  "lo-zh": "non-en",
+  "lt-en": "en-centric",
+  "lt-zh": "non-en",
+  "lv-en": "en-centric",
+  "lv-zh": "non-en",
+  "mk-en": "en-centric",
+  "mk-zh": "non-en",
+  "mn-en": "en-centric",
+  "mn-zh": "non-en",
+  "mr-en": "en-centric",
+  "mr-zh": "non-en",
+  "ms-en": "en-centric",
+  "ms-zh": "non-en",
+  "mt-en": "en-centric",
+  "mt-zh": "non-en",
+  "my-en": "en-centric",
+  "my-zh": "non-en",
+  "nb-en": "en-centric",
+  "nb-zh": "non-en",
+  "ne-en": "en-centric",
+  "ne-zh": "non-en",
+  "nl-en": "en-centric",
+  "nl-zh": "non-en",
+  "pa-en": "en-centric",
+  "pa-zh": "non-en",
+  "pl-en": "en-centric",
+  "pl-zh": "non-en",
+  "pt-en": "en-centric",
+  "pt-zh": "non-en",
+  "ro-en": "en-centric",
+  "ro-zh": "non-en",
+  "ru-en": "en-centric",
+  "ru-zh": "non-en",
+  "sk-en": "en-centric",
+  "sk-zh": "non-en",
+  "sl-en": "en-centric",
+  "sl-zh": "non-en",
+  "sq-en": "en-centric",
+  "sq-zh": "non-en",
+  "sr-en": "en-centric",
+  "sr-zh": "non-en",
+  "sv-en": "en-centric",
+  "sv-zh": "non-en",
+  "sw-en": "en-centric",
+  "sw-zh": "non-en",
+  "ta-en": "en-centric",
+  "ta-zh": "non-en",
+  "te-en": "en-centric",
+  "te-zh": "non-en",
+  "th-en": "en-centric",
+  "th-zh": "non-en",
+  "tl-en": "en-centric",
+  "tl-zh": "non-en",
+  "tr-en": "en-centric",
+  "tr-zh": "non-en",
+  "ug-en": "en-centric",
+  "ug-zh": "non-en",
+  "uk-en": "en-centric",
+  "uk-zh": "non-en",
+  "ur-en": "en-centric",
+  "ur-zh": "non-en",
+  "uz-en": "en-centric",
+  "uz-zh": "non-en",
+  "vi-en": "en-centric",
+  "vi-zh": "non-en",
+  "yue-en": "en-centric",
+  "yue-zh": "non-en",
+  "zh-af": "non-en",
+  "zh-ar": "non-en",
+  "zh-az": "non-en",
+  "zh-be": "non-en",
+  "zh-bg": "non-en",
+  "zh-bn": "non-en",
+  "zh-bs": "non-en",
+  "zh-ca": "non-en",
+  "zh-ceb": "non-en",
+  "zh-cs": "non-en",
+  "zh-cy": "non-en",
+  "zh-da": "non-en",
+  "zh-de": "non-en",
+  "zh-el": "non-en",
+  "zh-en": "en-centric",
+  "zh-es": "non-en",
+  "zh-et": "non-en",
+  "zh-eu": "non-en",
+  "zh-fa": "non-en",
+  "zh-fi": "non-en",
+  "zh-fr": "non-en",
+  "zh-gl": "non-en",
+  "zh-gu": "non-en",
+  "zh-he": "non-en",
+  "zh-hi": "non-en",
+  "zh-hr": "non-en",
+  "zh-hu": "non-en",
+  "zh-id": "non-en",
+  "zh-is": "non-en",
+  "zh-it": "non-en",
+  "zh-ja": "non-en",
+  "zh-ka": "non-en",
+  "zh-kk": "non-en",
+  "zh-km": "non-en",
+  "zh-ko": "non-en",
+  "zh-lo": "non-en",
+  "zh-lt": "non-en",
+  "zh-lv": "non-en",
+  "zh-mk": "non-en",
+  "zh-mn": "non-en",
+  "zh-mr": "non-en",
+  "zh-ms": "non-en",
+  "zh-mt": "non-en",
+  "zh-my": "non-en",
+  "zh-nb": "non-en",
+  "zh-ne": "non-en",
+  "zh-nl": "non-en",
+  "zh-pa": "non-en",
+  "zh-pl": "non-en",
+  "zh-pt": "non-en",
+  "zh-ro": "non-en",
+  "zh-ru": "non-en",
+  "zh-sk": "non-en",
+  "zh-sl": "non-en",
+  "zh-sq": "non-en",
+  "zh-sr": "non-en",
+  "zh-sv": "non-en",
+  "zh-sw": "non-en",
+  "zh-ta": "non-en",
+  "zh-te": "non-en",
+  "zh-th": "non-en",
+  "zh-tl": "non-en",
+  "zh-tr": "non-en",
+  "zh-ug": "non-en",
+  "zh-uk": "non-en",
+  "zh-ur": "non-en",
+  "zh-uz": "non-en",
+  "zh-vi": "non-en",
+  "zh-yue": "non-en"
+ }
+}

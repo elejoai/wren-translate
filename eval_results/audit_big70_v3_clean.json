@@ -1,0 +1,17 @@
+{
+  "dataset": "big70_v3_clean",
+  "rows": 23096781,
+  "license_class": {
+    "commercial_ok": 23096781
+  },
+  "wmt24pp_unique_src": 958,
+  "wmt24pp_unique_tgt": 15240,
+  "wmt24pp_src_exact_matches": 0,
+  "wmt24pp_tgt_exact_matches": 0,
+  "wmt24pp_src_overlap_pct": 0.0,
+  "flores200_devtest_unique_sents": 205477,
+  "flores200_src_exact_matches": 0,
+  "flores200_tgt_exact_matches": 0,
+  "flores200_src_overlap_pct": 0.0,
+  "elapsed_s": 143.7
+}

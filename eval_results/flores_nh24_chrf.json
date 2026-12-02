@@ -1,0 +1,194 @@
+{
+ "systems": {
+  "t5g7": "work/runs/teval/t5g7_nh24.jsonl",
+  "b1": "work/eval/m6/m6_b1_6l/flores_nh24.jsonl"
+ },
+ "per_dir": {
+  "t5g7": {
+   "ar-fr": {
+    "chrf": 44.79
+   },
+   "ar-tr": {
+    "chrf": 36.7
+   },
+   "bn-hi": {
+    "chrf": 38.58
+   },
+   "de-fr": {
+    "chrf": 49.74
+   },
+   "de-ru": {
+    "chrf": 39.86
+   },
+   "es-pt": {
+    "chrf": 49.21
+   },
+   "fr-ar": {
+    "chrf": 34.96
+   },
+   "fr-de": {
+    "chrf": 44.3
+   },
+   "fr-ru": {
+    "chrf": 39.67
+   },
+   "hi-bn": {
+    "chrf": 37.11
+   },
+   "id-ms": {
+    "chrf": 52.89
+   },
+   "ja-ko": {
+    "chrf": 23.68
+   },
+   "ja-th": {
+    "chrf": 37.83
+   },
+   "ko-ja": {
+    "chrf": 27.99
+   },
+   "ko-vi": {
+    "chrf": 39.8
+   },
+   "ms-id": {
+    "chrf": 54.49
+   },
+   "pt-es": {
+    "chrf": 48.08
+   },
+   "ru-de": {
+    "chrf": 42.83
+   },
+   "ru-fr": {
+    "chrf": 47.77
+   },
+   "ru-uk": {
+    "chrf": 43.6
+   },
+   "th-ja": {
+    "chrf": 23.61
+   },
+   "tr-ar": {
+    "chrf": 33.8
+   },
+   "uk-ru": {
+    "chrf": 45.62
+   },
+   "vi-ko": {
+    "chrf": 19.96
+   }
+  },
+  "b1": {
+   "ar-fr": {
+    "chrf": 53.14
+   },
+   "ar-tr": {
+    "chrf": 44.52
+   },
+   "bn-hi": {
+    "chrf": 43.44
+   },
+   "de-fr": {
+    "chrf": 56.92
+   },
+   "de-ru": {
+    "chrf": 47.48
+   },
+   "es-pt": {
+    "chrf": 52.99
+   },
+   "fr-ar": {
+    "chrf": 43.71
+   },
+   "fr-de": {
+    "chrf": 51.92
+   },
+   "fr-ru": {
+    "chrf": 47.74
+   },
+   "hi-bn": {
+    "chrf": 40.37
+   },
+   "id-ms": {
+    "chrf": 58.19
+   },
+   "ja-ko": {
+    "chrf": 28.3
+   },
+   "ja-th": {
+    "chrf": 45.31
+   },
+   "ko-ja": {
+    "chrf": 33.31
+   },
+   "ko-vi": {
+    "chrf": 46.9
+   },
+   "ms-id": {
+    "chrf": 60.56
+   },
+   "pt-es": {
+    "chrf": 50.39
+   },
+   "ru-de": {
+    "chrf": 50.04
+   },
+   "ru-fr": {
+    "chrf": 53.78
+   },
+   "ru-uk": {
+    "chrf": 48.72
+   },
+   "th-ja": {
+    "chrf": 30.95
+   },
+   "tr-ar": {
+    "chrf": 40.75
+   },
+   "uk-ru": {
+    "chrf": 50.82
+   },
+   "vi-ko": {
+    "chrf": 26.76
+   }
+  }
+ },
+ "summary": {
+  "t5g7": {
+   "non-en": {
+    "chrf": 39.87
+   }
+  },
+  "b1": {
+   "non-en": {
+    "chrf": 46.13
+   }
+  }
+ },
+ "groups": {
+  "ar-fr": "non-en",
+  "ar-tr": "non-en",
+  "bn-hi": "non-en",
+  "de-fr": "non-en",
+  "de-ru": "non-en",
+  "es-pt": "non-en",
+  "fr-ar": "non-en",
+  "fr-de": "non-en",
+  "fr-ru": "non-en",
+  "hi-bn": "non-en",
+  "id-ms": "non-en",
+  "ja-ko": "non-en",
+  "ja-th": "non-en",
+  "ko-ja": "non-en",
+  "ko-vi": "non-en",
+  "ms-id": "non-en",
+  "pt-es": "non-en",
+  "ru-de": "non-en",
+  "ru-fr": "non-en",
+  "ru-uk": "non-en",
+  "th-ja": "non-en",
+  "tr-ar": "non-en",
+  "uk-ru": "non-en",
+  "vi-ko": "non-en"
+ }
+}

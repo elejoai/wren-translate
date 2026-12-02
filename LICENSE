@@ -1,0 +1,63 @@
+WREN-TRANSLATE MODEL LICENSE AGREEMENT
+(Research, Evaluation & Benchmarking Free; Commercial License Required)
+
+Copyright (c) 2026 ELEJOAI (https://elejoai.com | x@elejoai.com). All rights reserved.
+
+1. SCOPE AND DEFINITIONS
+"Wren-Translate" refers to the machine learning model weights, tokenizer files, configuration files,
+and any Model Derivatives thereof released by ELEJOAI (including Wren-Translate-270M-6L and
+Wren-Translate-330M-12L). Wren-Translate is a modified Model Derivative built upon Google's
+T5Gemma 2 foundation model.
+
+2. PERMITTED NON-COMMERCIAL, RESEARCH, AND BENCHMARKING USE (FREE)
+Subject to Section 4 (Gemma Terms of Use Compliance), ELEJOAI hereby grants you a non-exclusive,
+worldwide, non-transferable, revocable, royalty-free license to download, copy, run, evaluate,
+and create non-commercial modifications of Wren-Translate SOLELY for:
+  (a) Academic and scientific research;
+  (b) Public or private benchmarking, evaluation, reproducibility verification, and leaderboard
+      participation (including WMT, FLORES-200, WMT24++, HalOmi, and academic shared tasks); and
+  (c) Personal, non-commercial experimentation and internal non-production evaluation.
+
+3. COMMERCIAL USE REQUIRES A SEPARATE COMMERCIAL LICENSE
+You may NOT use, reproduce, distribute, host, integrate, fine-tune for production, or otherwise
+exploit Wren-Translate (or any derivative model trained on its weights or outputs) for ANY
+Commercial Purpose without first obtaining a separate written Commercial License from ELEJOAI.
+
+"Commercial Purpose" includes, without limitation:
+  (a) Embedding or integrating Wren-Translate into any commercial product, mobile application,
+      desktop software, hardware device, or SDK;
+  (b) Offering translation, quality estimation, or API/SaaS services for direct or indirect
+      monetary compensation or commercial advantage;
+  (c) Internal business operations that generate revenue or replace paid translation services
+      at production scale; or
+  (d) Commercial redistribution or sublicensing to third parties.
+
+For commercial licensing inquiries (including on-device quantized INT8 mobile packs for iOS,
+Android, and HarmonyOS, C++ SDKs, and custom language packs), please contact:
+  ELEJOAI
+  Website: https://elejoai.com
+  Email:   x@elejoai.com
+
+4. MANDATORY COMPLIANCE WITH GOOGLE GEMMA TERMS OF USE
+Wren-Translate is built upon Google's T5Gemma 2 model and is therefore a "Model Derivative" under
+the Google Gemma Terms of Use. In addition to the terms of this Agreement, ALL use, reproduction,
+and distribution of Wren-Translate (whether under Section 2 or under a separate Commercial License
+from ELEJOAI) is strictly subject to:
+  (a) The Google Gemma Terms of Use: https://ai.google.dev/gemma/terms
+  (b) The Google Gemma Prohibited Use Policy: https://ai.google.dev/gemma/prohibited_use_policy
+  (c) Retaining the accompanying NOTICE file and providing a copy of the Gemma Terms of Use and
+      this License Agreement to any permitted downstream recipient.
+
+Nothing in this Agreement waives, reduces, or overrides any restriction or obligation imposed by
+the Google Gemma Terms of Use or the Gemma Prohibited Use Policy.
+
+5. CODE LICENSE
+Accompanying evaluation scripts, standalone inference wrapper (`wren_infer.py`), and Gradio demo
+application (`app.py`) are separately licensed under the Apache License, Version 2.0, unless
+explicitly stated otherwise in the file header.
+
+6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+WREN-TRANSLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL ELEJOAI OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE USE OF WREN-TRANSLATE.

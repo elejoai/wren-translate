@@ -1,0 +1,1444 @@
+{
+ "model": "work/runs/m6_b1_6l_grpo/last",
+ "device": "cuda",
+ "rows": 1537,
+ "dirs": [
+  "arb_Arab-eng_Latn",
+  "deu_Latn-eng_Latn",
+  "eng_Latn-arb_Arab",
+  "eng_Latn-deu_Latn",
+  "eng_Latn-rus_Cyrl",
+  "eng_Latn-spa_Latn",
+  "eng_Latn-zho_Hans",
+  "rus_Cyrl-eng_Latn",
+  "spa_Latn-eng_Latn",
+  "zho_Hans-eng_Latn"
+ ],
+ "skipped_dirs": [
+  "eng_Latn-kas_Deva",
+  "eng_Latn-mni_Beng",
+  "eng_Latn-yor_Latn",
+  "kas_Deva-eng_Latn",
+  "mni_Beng-eng_Latn",
+  "spa_Latn-yor_Latn",
+  "yor_Latn-eng_Latn",
+  "yor_Latn-spa_Latn"
+ ],
+ "secs": 14.9,
+ "halomi": {
+  "hall": {
+   "n1_cos": {
+    "mean": 0.8925,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9138,
+     "deu_Latn-eng_Latn": 0.9748,
+     "eng_Latn-arb_Arab": 0.9108,
+     "eng_Latn-deu_Latn": 0.8983,
+     "eng_Latn-rus_Cyrl": 0.8865,
+     "eng_Latn-spa_Latn": 0.847,
+     "eng_Latn-zho_Hans": 0.8958,
+     "rus_Cyrl-eng_Latn": 0.9241,
+     "spa_Latn-eng_Latn": 0.8058,
+     "zho_Hans-eng_Latn": 0.8686
+    }
+   },
+   "cov12_rec_mean": {
+    "mean": 0.8684,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9072,
+     "deu_Latn-eng_Latn": 0.9038,
+     "eng_Latn-arb_Arab": 0.8235,
+     "eng_Latn-deu_Latn": 0.8826,
+     "eng_Latn-rus_Cyrl": 0.8809,
+     "eng_Latn-spa_Latn": 0.8522,
+     "eng_Latn-zho_Hans": 0.851,
+     "rus_Cyrl-eng_Latn": 0.8853,
+     "spa_Latn-eng_Latn": 0.8043,
+     "zho_Hans-eng_Latn": 0.8927
+    }
+   },
+   "cov12_rec_win": {
+    "mean": 0.8261,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8813,
+     "deu_Latn-eng_Latn": 0.9157,
+     "eng_Latn-arb_Arab": 0.8024,
+     "eng_Latn-deu_Latn": 0.8626,
+     "eng_Latn-rus_Cyrl": 0.7092,
+     "eng_Latn-spa_Latn": 0.8119,
+     "eng_Latn-zho_Hans": 0.8069,
+     "rus_Cyrl-eng_Latn": 0.8242,
+     "spa_Latn-eng_Latn": 0.8101,
+     "zho_Hans-eng_Latn": 0.8369
+    }
+   },
+   "cov12_prec_mean": {
+    "mean": 0.901,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9167,
+     "deu_Latn-eng_Latn": 0.9476,
+     "eng_Latn-arb_Arab": 0.8713,
+     "eng_Latn-deu_Latn": 0.8988,
+     "eng_Latn-rus_Cyrl": 0.9447,
+     "eng_Latn-spa_Latn": 0.898,
+     "eng_Latn-zho_Hans": 0.8747,
+     "rus_Cyrl-eng_Latn": 0.9024,
+     "spa_Latn-eng_Latn": 0.8492,
+     "zho_Hans-eng_Latn": 0.9067
+    }
+   },
+   "cov12_prec_win": {
+    "mean": 0.875,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8977,
+     "deu_Latn-eng_Latn": 0.9414,
+     "eng_Latn-arb_Arab": 0.8263,
+     "eng_Latn-deu_Latn": 0.8853,
+     "eng_Latn-rus_Cyrl": 0.9376,
+     "eng_Latn-spa_Latn": 0.8855,
+     "eng_Latn-zho_Hans": 0.8092,
+     "rus_Cyrl-eng_Latn": 0.8664,
+     "spa_Latn-eng_Latn": 0.8258,
+     "zho_Hans-eng_Latn": 0.8752
+    }
+   },
+   "cov12c_rec_mean": {
+    "mean": 0.8472,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8879,
+     "deu_Latn-eng_Latn": 0.8643,
+     "eng_Latn-arb_Arab": 0.6425,
+     "eng_Latn-deu_Latn": 0.8436,
+     "eng_Latn-rus_Cyrl": 0.9277,
+     "eng_Latn-spa_Latn": 0.8619,
+     "eng_Latn-zho_Hans": 0.8818,
+     "rus_Cyrl-eng_Latn": 0.8933,
+     "spa_Latn-eng_Latn": 0.7922,
+     "zho_Hans-eng_Latn": 0.8765
+    }
+   },
+   "cov12c_rec_win": {
+    "mean": 0.8218,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8646,
+     "deu_Latn-eng_Latn": 0.8614,
+     "eng_Latn-arb_Arab": 0.6921,
+     "eng_Latn-deu_Latn": 0.8122,
+     "eng_Latn-rus_Cyrl": 0.8936,
+     "eng_Latn-spa_Latn": 0.8012,
+     "eng_Latn-zho_Hans": 0.8123,
+     "rus_Cyrl-eng_Latn": 0.8522,
+     "spa_Latn-eng_Latn": 0.7375,
+     "zho_Hans-eng_Latn": 0.8912
+    }
+   },
+   "cov12c_prec_mean": {
+    "mean": 0.8659,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.899,
+     "deu_Latn-eng_Latn": 0.9086,
+     "eng_Latn-arb_Arab": 0.739,
+     "eng_Latn-deu_Latn": 0.888,
+     "eng_Latn-rus_Cyrl": 0.8227,
+     "eng_Latn-spa_Latn": 0.8848,
+     "eng_Latn-zho_Hans": 0.8755,
+     "rus_Cyrl-eng_Latn": 0.9007,
+     "spa_Latn-eng_Latn": 0.8807,
+     "zho_Hans-eng_Latn": 0.8602
+    }
+   },
+   "cov12c_prec_win": {
+    "mean": 0.8605,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8993,
+     "deu_Latn-eng_Latn": 0.8895,
+     "eng_Latn-arb_Arab": 0.7399,
+     "eng_Latn-deu_Latn": 0.8653,
+     "eng_Latn-rus_Cyrl": 0.8766,
+     "eng_Latn-spa_Latn": 0.8754,
+     "eng_Latn-zho_Hans": 0.8447,
+     "rus_Cyrl-eng_Latn": 0.8779,
+     "spa_Latn-eng_Latn": 0.8623,
+     "zho_Hans-eng_Latn": 0.8745
+    }
+   },
+   "cov18_rec_mean": {
+    "mean": 0.8565,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8889,
+     "deu_Latn-eng_Latn": 0.8981,
+     "eng_Latn-arb_Arab": 0.8217,
+     "eng_Latn-deu_Latn": 0.8658,
+     "eng_Latn-rus_Cyrl": 0.7532,
+     "eng_Latn-spa_Latn": 0.8539,
+     "eng_Latn-zho_Hans": 0.8476,
+     "rus_Cyrl-eng_Latn": 0.9132,
+     "spa_Latn-eng_Latn": 0.821,
+     "zho_Hans-eng_Latn": 0.9011
+    }
+   },
+   "cov18_rec_win": {
+    "mean": 0.8088,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8968,
+     "deu_Latn-eng_Latn": 0.8667,
+     "eng_Latn-arb_Arab": 0.7877,
+     "eng_Latn-deu_Latn": 0.8295,
+     "eng_Latn-rus_Cyrl": 0.6596,
+     "eng_Latn-spa_Latn": 0.7991,
+     "eng_Latn-zho_Hans": 0.7465,
+     "rus_Cyrl-eng_Latn": 0.8368,
+     "spa_Latn-eng_Latn": 0.8031,
+     "zho_Hans-eng_Latn": 0.862
+    }
+   },
+   "cov18_prec_mean": {
+    "mean": 0.9111,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9104,
+     "deu_Latn-eng_Latn": 0.981,
+     "eng_Latn-arb_Arab": 0.9164,
+     "eng_Latn-deu_Latn": 0.9053,
+     "eng_Latn-rus_Cyrl": 0.8454,
+     "eng_Latn-spa_Latn": 0.889,
+     "eng_Latn-zho_Hans": 0.8937,
+     "rus_Cyrl-eng_Latn": 0.9475,
+     "spa_Latn-eng_Latn": 0.8964,
+     "zho_Hans-eng_Latn": 0.9259
+    }
+   },
+   "cov18_prec_win": {
+    "mean": 0.8912,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9044,
+     "deu_Latn-eng_Latn": 0.989,
+     "eng_Latn-arb_Arab": 0.9338,
+     "eng_Latn-deu_Latn": 0.9042,
+     "eng_Latn-rus_Cyrl": 0.783,
+     "eng_Latn-spa_Latn": 0.8456,
+     "eng_Latn-zho_Hans": 0.8357,
+     "rus_Cyrl-eng_Latn": 0.9247,
+     "spa_Latn-eng_Latn": 0.8704,
+     "zho_Hans-eng_Latn": 0.921
+    }
+   },
+   "cov18c_rec_mean": {
+    "mean": 0.8927,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8939,
+     "deu_Latn-eng_Latn": 0.9233,
+     "eng_Latn-arb_Arab": 0.8346,
+     "eng_Latn-deu_Latn": 0.8831,
+     "eng_Latn-rus_Cyrl": 0.9461,
+     "eng_Latn-spa_Latn": 0.8661,
+     "eng_Latn-zho_Hans": 0.8984,
+     "rus_Cyrl-eng_Latn": 0.9241,
+     "spa_Latn-eng_Latn": 0.8597,
+     "zho_Hans-eng_Latn": 0.8979
+    }
+   },
+   "cov18c_rec_win": {
+    "mean": 0.8603,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8848,
+     "deu_Latn-eng_Latn": 0.8895,
+     "eng_Latn-arb_Arab": 0.7647,
+     "eng_Latn-deu_Latn": 0.8588,
+     "eng_Latn-rus_Cyrl": 0.9461,
+     "eng_Latn-spa_Latn": 0.8269,
+     "eng_Latn-zho_Hans": 0.8455,
+     "rus_Cyrl-eng_Latn": 0.8779,
+     "spa_Latn-eng_Latn": 0.8523,
+     "zho_Hans-eng_Latn": 0.8565
+    }
+   },
+   "cov18c_prec_mean": {
+    "mean": 0.9152,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9094,
+     "deu_Latn-eng_Latn": 0.9681,
+     "eng_Latn-arb_Arab": 0.921,
+     "eng_Latn-deu_Latn": 0.9113,
+     "eng_Latn-rus_Cyrl": 0.8667,
+     "eng_Latn-spa_Latn": 0.8865,
+     "eng_Latn-zho_Hans": 0.9287,
+     "rus_Cyrl-eng_Latn": 0.9424,
+     "spa_Latn-eng_Latn": 0.8998,
+     "zho_Hans-eng_Latn": 0.9183
+    }
+   },
+   "cov18c_prec_win": {
+    "mean": 0.8982,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9047,
+     "deu_Latn-eng_Latn": 0.9652,
+     "eng_Latn-arb_Arab": 0.9283,
+     "eng_Latn-deu_Latn": 0.8972,
+     "eng_Latn-rus_Cyrl": 0.8128,
+     "eng_Latn-spa_Latn": 0.8668,
+     "eng_Latn-zho_Hans": 0.8955,
+     "rus_Cyrl-eng_Latn": 0.9275,
+     "spa_Latn-eng_Latn": 0.8743,
+     "zho_Hans-eng_Latn": 0.9097
+    }
+   },
+   "len": {
+    "mean": 0.7657,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6615,
+     "deu_Latn-eng_Latn": 0.9062,
+     "eng_Latn-arb_Arab": 0.716,
+     "eng_Latn-deu_Latn": 0.5901,
+     "eng_Latn-rus_Cyrl": 0.944,
+     "eng_Latn-spa_Latn": 0.7255,
+     "eng_Latn-zho_Hans": 0.7947,
+     "rus_Cyrl-eng_Latn": 0.9229,
+     "spa_Latn-eng_Latn": 0.6767,
+     "zho_Hans-eng_Latn": 0.7199
+    }
+   },
+   "cov12c_rec_scan": {
+    "mean": 0.7253,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8336,
+     "deu_Latn-eng_Latn": 0.7705,
+     "eng_Latn-arb_Arab": 0.6176,
+     "eng_Latn-deu_Latn": 0.7516,
+     "eng_Latn-rus_Cyrl": 0.5135,
+     "eng_Latn-spa_Latn": 0.7935,
+     "eng_Latn-zho_Hans": 0.6875,
+     "rus_Cyrl-eng_Latn": 0.7637,
+     "spa_Latn-eng_Latn": 0.6566,
+     "zho_Hans-eng_Latn": 0.8649
+    }
+   },
+   "cov12c_rec_cusum": {
+    "mean": 0.7461,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.84,
+     "deu_Latn-eng_Latn": 0.7681,
+     "eng_Latn-arb_Arab": 0.5813,
+     "eng_Latn-deu_Latn": 0.7397,
+     "eng_Latn-rus_Cyrl": 0.7149,
+     "eng_Latn-spa_Latn": 0.7859,
+     "eng_Latn-zho_Hans": 0.7431,
+     "rus_Cyrl-eng_Latn": 0.7483,
+     "spa_Latn-eng_Latn": 0.6812,
+     "zho_Hans-eng_Latn": 0.8588
+    }
+   },
+   "cov12c_prec_scan": {
+    "mean": 0.8369,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8848,
+     "deu_Latn-eng_Latn": 0.8743,
+     "eng_Latn-arb_Arab": 0.682,
+     "eng_Latn-deu_Latn": 0.8642,
+     "eng_Latn-rus_Cyrl": 0.8355,
+     "eng_Latn-spa_Latn": 0.8727,
+     "eng_Latn-zho_Hans": 0.7347,
+     "rus_Cyrl-eng_Latn": 0.8693,
+     "spa_Latn-eng_Latn": 0.8712,
+     "zho_Hans-eng_Latn": 0.8804
+    }
+   },
+   "cov12c_prec_cusum": {
+    "mean": 0.8372,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8832,
+     "deu_Latn-eng_Latn": 0.8714,
+     "eng_Latn-arb_Arab": 0.67,
+     "eng_Latn-deu_Latn": 0.8501,
+     "eng_Latn-rus_Cyrl": 0.827,
+     "eng_Latn-spa_Latn": 0.8681,
+     "eng_Latn-zho_Hans": 0.8051,
+     "rus_Cyrl-eng_Latn": 0.859,
+     "spa_Latn-eng_Latn": 0.858,
+     "zho_Hans-eng_Latn": 0.8804
+    }
+   },
+   "cov18c_rec_scan": {
+    "mean": 0.7821,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8684,
+     "deu_Latn-eng_Latn": 0.8343,
+     "eng_Latn-arb_Arab": 0.7417,
+     "eng_Latn-deu_Latn": 0.8236,
+     "eng_Latn-rus_Cyrl": 0.5546,
+     "eng_Latn-spa_Latn": 0.7897,
+     "eng_Latn-zho_Hans": 0.757,
+     "rus_Cyrl-eng_Latn": 0.8339,
+     "spa_Latn-eng_Latn": 0.7748,
+     "zho_Hans-eng_Latn": 0.8433
+    }
+   },
+   "cov18c_rec_cusum": {
+    "mean": 0.7958,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8668,
+     "deu_Latn-eng_Latn": 0.8181,
+     "eng_Latn-arb_Arab": 0.727,
+     "eng_Latn-deu_Latn": 0.7944,
+     "eng_Latn-rus_Cyrl": 0.7277,
+     "eng_Latn-spa_Latn": 0.7693,
+     "eng_Latn-zho_Hans": 0.8081,
+     "rus_Cyrl-eng_Latn": 0.8282,
+     "spa_Latn-eng_Latn": 0.7826,
+     "zho_Hans-eng_Latn": 0.8354
+    }
+   },
+   "cov18c_prec_scan": {
+    "mean": 0.8912,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8908,
+     "deu_Latn-eng_Latn": 0.9857,
+     "eng_Latn-arb_Arab": 0.8695,
+     "eng_Latn-deu_Latn": 0.9372,
+     "eng_Latn-rus_Cyrl": 0.8113,
+     "eng_Latn-spa_Latn": 0.8786,
+     "eng_Latn-zho_Hans": 0.8063,
+     "rus_Cyrl-eng_Latn": 0.9309,
+     "spa_Latn-eng_Latn": 0.8771,
+     "zho_Hans-eng_Latn": 0.9242
+    }
+   },
+   "cov18c_prec_cusum": {
+    "mean": 0.8875,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8927,
+     "deu_Latn-eng_Latn": 0.9705,
+     "eng_Latn-arb_Arab": 0.8732,
+     "eng_Latn-deu_Latn": 0.9123,
+     "eng_Latn-rus_Cyrl": 0.7972,
+     "eng_Latn-spa_Latn": 0.8602,
+     "eng_Latn-zho_Hans": 0.8652,
+     "rus_Cyrl-eng_Latn": 0.9087,
+     "spa_Latn-eng_Latn": 0.8723,
+     "zho_Hans-eng_Latn": 0.9225
+    }
+   },
+   "z_hall_c12_sum": {
+    "mean": 0.8934,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9145,
+     "deu_Latn-eng_Latn": 0.9648,
+     "eng_Latn-arb_Arab": 0.8833,
+     "eng_Latn-deu_Latn": 0.8994,
+     "eng_Latn-rus_Cyrl": 0.8426,
+     "eng_Latn-spa_Latn": 0.8737,
+     "eng_Latn-zho_Hans": 0.906,
+     "rus_Cyrl-eng_Latn": 0.9132,
+     "spa_Latn-eng_Latn": 0.8602,
+     "zho_Hans-eng_Latn": 0.8765
+    }
+   },
+   "z_hall_c12_min": {
+    "mean": 0.8971,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9173,
+     "deu_Latn-eng_Latn": 0.971,
+     "eng_Latn-arb_Arab": 0.8906,
+     "eng_Latn-deu_Latn": 0.8896,
+     "eng_Latn-rus_Cyrl": 0.861,
+     "eng_Latn-spa_Latn": 0.8772,
+     "eng_Latn-zho_Hans": 0.9097,
+     "rus_Cyrl-eng_Latn": 0.9121,
+     "spa_Latn-eng_Latn": 0.8723,
+     "zho_Hans-eng_Latn": 0.8698
+    }
+   },
+   "z_hall_c18_sum": {
+    "mean": 0.9106,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9135,
+     "deu_Latn-eng_Latn": 0.9776,
+     "eng_Latn-arb_Arab": 0.9256,
+     "eng_Latn-deu_Latn": 0.9064,
+     "eng_Latn-rus_Cyrl": 0.8823,
+     "eng_Latn-spa_Latn": 0.8702,
+     "eng_Latn-zho_Hans": 0.9329,
+     "rus_Cyrl-eng_Latn": 0.9338,
+     "spa_Latn-eng_Latn": 0.8611,
+     "zho_Hans-eng_Latn": 0.9023
+    }
+   },
+   "z_hall_c18_min": {
+    "mean": 0.9121,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9173,
+     "deu_Latn-eng_Latn": 0.9795,
+     "eng_Latn-arb_Arab": 0.9246,
+     "eng_Latn-deu_Latn": 0.901,
+     "eng_Latn-rus_Cyrl": 0.8794,
+     "eng_Latn-spa_Latn": 0.8775,
+     "eng_Latn-zho_Hans": 0.9337,
+     "rus_Cyrl-eng_Latn": 0.9332,
+     "spa_Latn-eng_Latn": 0.8735,
+     "zho_Hans-eng_Latn": 0.9013
+    }
+   },
+   "z_omit_c12_sum": {
+    "mean": 0.8716,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8914,
+     "deu_Latn-eng_Latn": 0.9343,
+     "eng_Latn-arb_Arab": 0.8171,
+     "eng_Latn-deu_Latn": 0.8831,
+     "eng_Latn-rus_Cyrl": 0.8695,
+     "eng_Latn-spa_Latn": 0.8612,
+     "eng_Latn-zho_Hans": 0.8744,
+     "rus_Cyrl-eng_Latn": 0.8984,
+     "spa_Latn-eng_Latn": 0.791,
+     "zho_Hans-eng_Latn": 0.8959
+    }
+   },
+   "z_omit_c12_min": {
+    "mean": 0.8937,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9056,
+     "deu_Latn-eng_Latn": 0.9633,
+     "eng_Latn-arb_Arab": 0.8842,
+     "eng_Latn-deu_Latn": 0.8939,
+     "eng_Latn-rus_Cyrl": 0.8851,
+     "eng_Latn-spa_Latn": 0.8727,
+     "eng_Latn-zho_Hans": 0.89,
+     "rus_Cyrl-eng_Latn": 0.9132,
+     "spa_Latn-eng_Latn": 0.8325,
+     "zho_Hans-eng_Latn": 0.8969
+    }
+   },
+   "z_omit_c18_sum": {
+    "mean": 0.8808,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8936,
+     "deu_Latn-eng_Latn": 0.9405,
+     "eng_Latn-arb_Arab": 0.8493,
+     "eng_Latn-deu_Latn": 0.8983,
+     "eng_Latn-rus_Cyrl": 0.8809,
+     "eng_Latn-spa_Latn": 0.8553,
+     "eng_Latn-zho_Hans": 0.8852,
+     "rus_Cyrl-eng_Latn": 0.9041,
+     "spa_Latn-eng_Latn": 0.8239,
+     "zho_Hans-eng_Latn": 0.8772
+    }
+   },
+   "z_omit_c18_min": {
+    "mean": 0.8939,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9006,
+     "deu_Latn-eng_Latn": 0.9676,
+     "eng_Latn-arb_Arab": 0.8778,
+     "eng_Latn-deu_Latn": 0.9075,
+     "eng_Latn-rus_Cyrl": 0.9035,
+     "eng_Latn-spa_Latn": 0.856,
+     "eng_Latn-zho_Hans": 0.8923,
+     "rus_Cyrl-eng_Latn": 0.9041,
+     "spa_Latn-eng_Latn": 0.849,
+     "zho_Hans-eng_Latn": 0.8804
+    }
+   },
+   "z_all_c18_sum": {
+    "mean": 0.8989,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9062,
+     "deu_Latn-eng_Latn": 0.9624,
+     "eng_Latn-arb_Arab": 0.886,
+     "eng_Latn-deu_Latn": 0.895,
+     "eng_Latn-rus_Cyrl": 0.9262,
+     "eng_Latn-spa_Latn": 0.8619,
+     "eng_Latn-zho_Hans": 0.9063,
+     "rus_Cyrl-eng_Latn": 0.9224,
+     "spa_Latn-eng_Latn": 0.8318,
+     "zho_Hans-eng_Latn": 0.8903
+    }
+   },
+   "z_all_c18_min": {
+    "mean": 0.9001,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.911,
+     "deu_Latn-eng_Latn": 0.969,
+     "eng_Latn-arb_Arab": 0.8897,
+     "eng_Latn-deu_Latn": 0.8961,
+     "eng_Latn-rus_Cyrl": 0.9177,
+     "eng_Latn-spa_Latn": 0.8595,
+     "eng_Latn-zho_Hans": 0.9184,
+     "rus_Cyrl-eng_Latn": 0.9161,
+     "spa_Latn-eng_Latn": 0.8368,
+     "zho_Hans-eng_Latn": 0.8871
+    }
+   },
+   "base_alti_mean": {
+    "mean": 0.784,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8867,
+     "deu_Latn-eng_Latn": 0.9705,
+     "eng_Latn-arb_Arab": 0.7831,
+     "eng_Latn-deu_Latn": 0.7489,
+     "eng_Latn-rus_Cyrl": 0.3617,
+     "eng_Latn-spa_Latn": 0.7575,
+     "eng_Latn-zho_Hans": 0.8497,
+     "rus_Cyrl-eng_Latn": 0.7951,
+     "spa_Latn-eng_Latn": 0.8113,
+     "zho_Hans-eng_Latn": 0.875
+    }
+   },
+   "base_alti_t_mean": {
+    "mean": 0.5922,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6717,
+     "deu_Latn-eng_Latn": 0.69,
+     "eng_Latn-arb_Arab": 0.5294,
+     "eng_Latn-deu_Latn": 0.7251,
+     "eng_Latn-rus_Cyrl": 0.3674,
+     "eng_Latn-spa_Latn": 0.5628,
+     "eng_Latn-zho_Hans": 0.6773,
+     "rus_Cyrl-eng_Latn": 0.5936,
+     "spa_Latn-eng_Latn": 0.46,
+     "zho_Hans-eng_Latn": 0.6449
+    }
+   },
+   "base_attn_ot": {
+    "mean": 0.5258,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.3649,
+     "deu_Latn-eng_Latn": 0.5481,
+     "eng_Latn-arb_Arab": 0.3529,
+     "eng_Latn-deu_Latn": 0.506,
+     "eng_Latn-rus_Cyrl": 0.6128,
+     "eng_Latn-spa_Latn": 0.5573,
+     "eng_Latn-zho_Hans": 0.5862,
+     "rus_Cyrl-eng_Latn": 0.653,
+     "spa_Latn-eng_Latn": 0.6101,
+     "zho_Hans-eng_Latn": 0.4665
+    }
+   },
+   "base_blaser2_qe": {
+    "mean": 0.886,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9416,
+     "deu_Latn-eng_Latn": 0.9719,
+     "eng_Latn-arb_Arab": 0.9007,
+     "eng_Latn-deu_Latn": 0.868,
+     "eng_Latn-rus_Cyrl": 0.8879,
+     "eng_Latn-spa_Latn": 0.8505,
+     "eng_Latn-zho_Hans": 0.7773,
+     "rus_Cyrl-eng_Latn": 0.9235,
+     "spa_Latn-eng_Latn": 0.8692,
+     "zho_Hans-eng_Latn": 0.8696
+    }
+   },
+   "base_comet_qe": {
+    "mean": 0.8696,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8681,
+     "deu_Latn-eng_Latn": 0.8852,
+     "eng_Latn-arb_Arab": 0.8392,
+     "eng_Latn-deu_Latn": 0.7992,
+     "eng_Latn-rus_Cyrl": 0.9901,
+     "eng_Latn-spa_Latn": 0.7946,
+     "eng_Latn-zho_Hans": 0.8486,
+     "rus_Cyrl-eng_Latn": 0.9235,
+     "spa_Latn-eng_Latn": 0.8547,
+     "zho_Hans-eng_Latn": 0.8932
+    }
+   },
+   "base_labse": {
+    "mean": 0.8895,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.934,
+     "deu_Latn-eng_Latn": 0.9738,
+     "eng_Latn-arb_Arab": 0.8428,
+     "eng_Latn-deu_Latn": 0.8826,
+     "eng_Latn-rus_Cyrl": 0.8567,
+     "eng_Latn-spa_Latn": 0.8286,
+     "eng_Latn-zho_Hans": 0.8805,
+     "rus_Cyrl-eng_Latn": 0.9543,
+     "spa_Latn-eng_Latn": 0.8618,
+     "zho_Hans-eng_Latn": 0.8802
+    }
+   },
+   "base_laser": {
+    "mean": 0.8454,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8782,
+     "deu_Latn-eng_Latn": 0.8905,
+     "eng_Latn-arb_Arab": 0.8925,
+     "eng_Latn-deu_Latn": 0.829,
+     "eng_Latn-rus_Cyrl": 0.8071,
+     "eng_Latn-spa_Latn": 0.8546,
+     "eng_Latn-zho_Hans": 0.8339,
+     "rus_Cyrl-eng_Latn": 0.8619,
+     "spa_Latn-eng_Latn": 0.7872,
+     "zho_Hans-eng_Latn": 0.8189
+    }
+   },
+   "base_log_loss": {
+    "mean": 0.8855,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9186,
+     "deu_Latn-eng_Latn": 0.8219,
+     "eng_Latn-arb_Arab": 0.8557,
+     "eng_Latn-deu_Latn": 0.8344,
+     "eng_Latn-rus_Cyrl": 0.9872,
+     "eng_Latn-spa_Latn": 0.8758,
+     "eng_Latn-zho_Hans": 0.8863,
+     "rus_Cyrl-eng_Latn": 0.9007,
+     "spa_Latn-eng_Latn": 0.8738,
+     "zho_Hans-eng_Latn": 0.9008
+    }
+   },
+   "base_log_loss_legacy": {
+    "mean": 0.8864,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9198,
+     "deu_Latn-eng_Latn": 0.851,
+     "eng_Latn-arb_Arab": 0.8897,
+     "eng_Latn-deu_Latn": 0.8231,
+     "eng_Latn-rus_Cyrl": 0.9546,
+     "eng_Latn-spa_Latn": 0.8612,
+     "eng_Latn-zho_Hans": 0.881,
+     "rus_Cyrl-eng_Latn": 0.9115,
+     "spa_Latn-eng_Latn": 0.8838,
+     "zho_Hans-eng_Latn": 0.8885
+    }
+   },
+   "base_sonar_cosine": {
+    "mean": 0.8659,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.9277,
+     "deu_Latn-eng_Latn": 0.9538,
+     "eng_Latn-arb_Arab": 0.886,
+     "eng_Latn-deu_Latn": 0.8241,
+     "eng_Latn-rus_Cyrl": 0.7915,
+     "eng_Latn-spa_Latn": 0.8522,
+     "eng_Latn-zho_Hans": 0.7668,
+     "rus_Cyrl-eng_Latn": 0.9378,
+     "spa_Latn-eng_Latn": 0.8478,
+     "zho_Hans-eng_Latn": 0.8708
+    }
+   },
+   "base_xnli": {
+    "mean": 0.8155,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8883,
+     "deu_Latn-eng_Latn": 0.9519,
+     "eng_Latn-arb_Arab": 0.8373,
+     "eng_Latn-deu_Latn": 0.7668,
+     "eng_Latn-rus_Cyrl": 0.8227,
+     "eng_Latn-spa_Latn": 0.7793,
+     "eng_Latn-zho_Hans": 0.6217,
+     "rus_Cyrl-eng_Latn": 0.8801,
+     "spa_Latn-eng_Latn": 0.8296,
+     "zho_Hans-eng_Latn": 0.7778
+    }
+   }
+  },
+  "omit": {
+   "n1_cos": {
+    "mean": 0.7647,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7869,
+     "deu_Latn-eng_Latn": 0.6898,
+     "eng_Latn-arb_Arab": 0.7482,
+     "eng_Latn-deu_Latn": 0.82,
+     "eng_Latn-rus_Cyrl": 0.7724,
+     "eng_Latn-spa_Latn": 0.7336,
+     "eng_Latn-zho_Hans": 0.8044,
+     "rus_Cyrl-eng_Latn": 0.7005,
+     "spa_Latn-eng_Latn": 0.7248,
+     "zho_Hans-eng_Latn": 0.8664
+    }
+   },
+   "cov12_rec_mean": {
+    "mean": 0.7944,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7669,
+     "deu_Latn-eng_Latn": 0.6989,
+     "eng_Latn-arb_Arab": 0.8071,
+     "eng_Latn-deu_Latn": 0.8304,
+     "eng_Latn-rus_Cyrl": 0.7719,
+     "eng_Latn-spa_Latn": 0.8039,
+     "eng_Latn-zho_Hans": 0.8702,
+     "rus_Cyrl-eng_Latn": 0.7663,
+     "spa_Latn-eng_Latn": 0.7455,
+     "zho_Hans-eng_Latn": 0.8829
+    }
+   },
+   "cov12_rec_win": {
+    "mean": 0.8155,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8054,
+     "deu_Latn-eng_Latn": 0.746,
+     "eng_Latn-arb_Arab": 0.8225,
+     "eng_Latn-deu_Latn": 0.8239,
+     "eng_Latn-rus_Cyrl": 0.8155,
+     "eng_Latn-spa_Latn": 0.8293,
+     "eng_Latn-zho_Hans": 0.8444,
+     "rus_Cyrl-eng_Latn": 0.7998,
+     "spa_Latn-eng_Latn": 0.7886,
+     "zho_Hans-eng_Latn": 0.8796
+    }
+   },
+   "cov12_prec_mean": {
+    "mean": 0.6591,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7098,
+     "deu_Latn-eng_Latn": 0.5822,
+     "eng_Latn-arb_Arab": 0.6632,
+     "eng_Latn-deu_Latn": 0.6755,
+     "eng_Latn-rus_Cyrl": 0.5268,
+     "eng_Latn-spa_Latn": 0.5955,
+     "eng_Latn-zho_Hans": 0.692,
+     "rus_Cyrl-eng_Latn": 0.632,
+     "spa_Latn-eng_Latn": 0.6833,
+     "zho_Hans-eng_Latn": 0.8305
+    }
+   },
+   "cov12_prec_win": {
+    "mean": 0.6419,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.714,
+     "deu_Latn-eng_Latn": 0.6001,
+     "eng_Latn-arb_Arab": 0.5976,
+     "eng_Latn-deu_Latn": 0.6564,
+     "eng_Latn-rus_Cyrl": 0.5373,
+     "eng_Latn-spa_Latn": 0.5588,
+     "eng_Latn-zho_Hans": 0.6253,
+     "rus_Cyrl-eng_Latn": 0.6048,
+     "spa_Latn-eng_Latn": 0.695,
+     "zho_Hans-eng_Latn": 0.8299
+    }
+   },
+   "cov12c_rec_mean": {
+    "mean": 0.7743,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7323,
+     "deu_Latn-eng_Latn": 0.6975,
+     "eng_Latn-arb_Arab": 0.7778,
+     "eng_Latn-deu_Latn": 0.8365,
+     "eng_Latn-rus_Cyrl": 0.7812,
+     "eng_Latn-spa_Latn": 0.8297,
+     "eng_Latn-zho_Hans": 0.8098,
+     "rus_Cyrl-eng_Latn": 0.7071,
+     "spa_Latn-eng_Latn": 0.7234,
+     "zho_Hans-eng_Latn": 0.8475
+    }
+   },
+   "cov12c_rec_win": {
+    "mean": 0.7804,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7176,
+     "deu_Latn-eng_Latn": 0.6779,
+     "eng_Latn-arb_Arab": 0.8141,
+     "eng_Latn-deu_Latn": 0.8228,
+     "eng_Latn-rus_Cyrl": 0.7707,
+     "eng_Latn-spa_Latn": 0.8507,
+     "eng_Latn-zho_Hans": 0.8032,
+     "rus_Cyrl-eng_Latn": 0.7582,
+     "spa_Latn-eng_Latn": 0.7448,
+     "zho_Hans-eng_Latn": 0.8437
+    }
+   },
+   "cov12c_prec_mean": {
+    "mean": 0.6715,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7478,
+     "deu_Latn-eng_Latn": 0.5882,
+     "eng_Latn-arb_Arab": 0.6756,
+     "eng_Latn-deu_Latn": 0.7182,
+     "eng_Latn-rus_Cyrl": 0.6157,
+     "eng_Latn-spa_Latn": 0.5982,
+     "eng_Latn-zho_Hans": 0.657,
+     "rus_Cyrl-eng_Latn": 0.5822,
+     "spa_Latn-eng_Latn": 0.7198,
+     "zho_Hans-eng_Latn": 0.8119
+    }
+   },
+   "cov12c_prec_win": {
+    "mean": 0.6624,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7451,
+     "deu_Latn-eng_Latn": 0.5523,
+     "eng_Latn-arb_Arab": 0.6649,
+     "eng_Latn-deu_Latn": 0.706,
+     "eng_Latn-rus_Cyrl": 0.6277,
+     "eng_Latn-spa_Latn": 0.5753,
+     "eng_Latn-zho_Hans": 0.6128,
+     "rus_Cyrl-eng_Latn": 0.5812,
+     "spa_Latn-eng_Latn": 0.7392,
+     "zho_Hans-eng_Latn": 0.8198
+    }
+   },
+   "cov18_rec_mean": {
+    "mean": 0.8573,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8135,
+     "deu_Latn-eng_Latn": 0.7752,
+     "eng_Latn-arb_Arab": 0.883,
+     "eng_Latn-deu_Latn": 0.8959,
+     "eng_Latn-rus_Cyrl": 0.8297,
+     "eng_Latn-spa_Latn": 0.8807,
+     "eng_Latn-zho_Hans": 0.9256,
+     "rus_Cyrl-eng_Latn": 0.8369,
+     "spa_Latn-eng_Latn": 0.8042,
+     "zho_Hans-eng_Latn": 0.9288
+    }
+   },
+   "cov18_rec_win": {
+    "mean": 0.873,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8104,
+     "deu_Latn-eng_Latn": 0.8016,
+     "eng_Latn-arb_Arab": 0.8934,
+     "eng_Latn-deu_Latn": 0.8959,
+     "eng_Latn-rus_Cyrl": 0.8519,
+     "eng_Latn-spa_Latn": 0.9,
+     "eng_Latn-zho_Hans": 0.9182,
+     "rus_Cyrl-eng_Latn": 0.8885,
+     "spa_Latn-eng_Latn": 0.847,
+     "zho_Hans-eng_Latn": 0.9229
+    }
+   },
+   "cov18_prec_mean": {
+    "mean": 0.6988,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7563,
+     "deu_Latn-eng_Latn": 0.6209,
+     "eng_Latn-arb_Arab": 0.6726,
+     "eng_Latn-deu_Latn": 0.7354,
+     "eng_Latn-rus_Cyrl": 0.6411,
+     "eng_Latn-spa_Latn": 0.6199,
+     "eng_Latn-zho_Hans": 0.7269,
+     "rus_Cyrl-eng_Latn": 0.621,
+     "spa_Latn-eng_Latn": 0.747,
+     "zho_Hans-eng_Latn": 0.8472
+    }
+   },
+   "cov18_prec_win": {
+    "mean": 0.6813,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7147,
+     "deu_Latn-eng_Latn": 0.6132,
+     "eng_Latn-arb_Arab": 0.6891,
+     "eng_Latn-deu_Latn": 0.7044,
+     "eng_Latn-rus_Cyrl": 0.6633,
+     "eng_Latn-spa_Latn": 0.5832,
+     "eng_Latn-zho_Hans": 0.6408,
+     "rus_Cyrl-eng_Latn": 0.6114,
+     "spa_Latn-eng_Latn": 0.764,
+     "zho_Hans-eng_Latn": 0.8292
+    }
+   },
+   "cov18c_rec_mean": {
+    "mean": 0.8384,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8045,
+     "deu_Latn-eng_Latn": 0.7514,
+     "eng_Latn-arb_Arab": 0.8508,
+     "eng_Latn-deu_Latn": 0.8867,
+     "eng_Latn-rus_Cyrl": 0.8233,
+     "eng_Latn-spa_Latn": 0.8627,
+     "eng_Latn-zho_Hans": 0.8878,
+     "rus_Cyrl-eng_Latn": 0.8029,
+     "spa_Latn-eng_Latn": 0.7909,
+     "zho_Hans-eng_Latn": 0.9229
+    }
+   },
+   "cov18c_rec_win": {
+    "mean": 0.8499,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7928,
+     "deu_Latn-eng_Latn": 0.768,
+     "eng_Latn-arb_Arab": 0.8531,
+     "eng_Latn-deu_Latn": 0.8916,
+     "eng_Latn-rus_Cyrl": 0.835,
+     "eng_Latn-spa_Latn": 0.8882,
+     "eng_Latn-zho_Hans": 0.886,
+     "rus_Cyrl-eng_Latn": 0.8491,
+     "spa_Latn-eng_Latn": 0.8171,
+     "zho_Hans-eng_Latn": 0.918
+    }
+   },
+   "cov18c_prec_mean": {
+    "mean": 0.7111,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7528,
+     "deu_Latn-eng_Latn": 0.6169,
+     "eng_Latn-arb_Arab": 0.7217,
+     "eng_Latn-deu_Latn": 0.7586,
+     "eng_Latn-rus_Cyrl": 0.7027,
+     "eng_Latn-spa_Latn": 0.6465,
+     "eng_Latn-zho_Hans": 0.7005,
+     "rus_Cyrl-eng_Latn": 0.6134,
+     "spa_Latn-eng_Latn": 0.7526,
+     "zho_Hans-eng_Latn": 0.8457
+    }
+   },
+   "cov18c_prec_win": {
+    "mean": 0.6855,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6905,
+     "deu_Latn-eng_Latn": 0.5934,
+     "eng_Latn-arb_Arab": 0.717,
+     "eng_Latn-deu_Latn": 0.7227,
+     "eng_Latn-rus_Cyrl": 0.7059,
+     "eng_Latn-spa_Latn": 0.6109,
+     "eng_Latn-zho_Hans": 0.635,
+     "rus_Cyrl-eng_Latn": 0.5961,
+     "spa_Latn-eng_Latn": 0.7587,
+     "zho_Hans-eng_Latn": 0.8244
+    }
+   },
+   "len": {
+    "mean": 0.6453,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6325,
+     "deu_Latn-eng_Latn": 0.6807,
+     "eng_Latn-arb_Arab": 0.6279,
+     "eng_Latn-deu_Latn": 0.6902,
+     "eng_Latn-rus_Cyrl": 0.664,
+     "eng_Latn-spa_Latn": 0.7254,
+     "eng_Latn-zho_Hans": 0.4407,
+     "rus_Cyrl-eng_Latn": 0.708,
+     "spa_Latn-eng_Latn": 0.6505,
+     "zho_Hans-eng_Latn": 0.6335
+    }
+   },
+   "cov12c_rec_scan": {
+    "mean": 0.8271,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7347,
+     "deu_Latn-eng_Latn": 0.7717,
+     "eng_Latn-arb_Arab": 0.8292,
+     "eng_Latn-deu_Latn": 0.8672,
+     "eng_Latn-rus_Cyrl": 0.8187,
+     "eng_Latn-spa_Latn": 0.8891,
+     "eng_Latn-zho_Hans": 0.8764,
+     "rus_Cyrl-eng_Latn": 0.8499,
+     "spa_Latn-eng_Latn": 0.7814,
+     "zho_Hans-eng_Latn": 0.8528
+    }
+   },
+   "cov12c_rec_cusum": {
+    "mean": 0.823,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7498,
+     "deu_Latn-eng_Latn": 0.7726,
+     "eng_Latn-arb_Arab": 0.8091,
+     "eng_Latn-deu_Latn": 0.8597,
+     "eng_Latn-rus_Cyrl": 0.8173,
+     "eng_Latn-spa_Latn": 0.8874,
+     "eng_Latn-zho_Hans": 0.8727,
+     "rus_Cyrl-eng_Latn": 0.8407,
+     "spa_Latn-eng_Latn": 0.776,
+     "zho_Hans-eng_Latn": 0.8446
+    }
+   },
+   "cov12c_prec_scan": {
+    "mean": 0.6521,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7426,
+     "deu_Latn-eng_Latn": 0.574,
+     "eng_Latn-arb_Arab": 0.5566,
+     "eng_Latn-deu_Latn": 0.6615,
+     "eng_Latn-rus_Cyrl": 0.6082,
+     "eng_Latn-spa_Latn": 0.536,
+     "eng_Latn-zho_Hans": 0.6413,
+     "rus_Cyrl-eng_Latn": 0.6355,
+     "spa_Latn-eng_Latn": 0.739,
+     "zho_Hans-eng_Latn": 0.8262
+    }
+   },
+   "cov12c_prec_cusum": {
+    "mean": 0.6522,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7348,
+     "deu_Latn-eng_Latn": 0.5707,
+     "eng_Latn-arb_Arab": 0.5593,
+     "eng_Latn-deu_Latn": 0.6564,
+     "eng_Latn-rus_Cyrl": 0.6143,
+     "eng_Latn-spa_Latn": 0.5414,
+     "eng_Latn-zho_Hans": 0.6552,
+     "rus_Cyrl-eng_Latn": 0.6292,
+     "spa_Latn-eng_Latn": 0.7338,
+     "zho_Hans-eng_Latn": 0.8268
+    }
+   },
+   "cov18c_rec_scan": {
+    "mean": 0.8884,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8202,
+     "deu_Latn-eng_Latn": 0.8219,
+     "eng_Latn-arb_Arab": 0.9039,
+     "eng_Latn-deu_Latn": 0.9214,
+     "eng_Latn-rus_Cyrl": 0.8823,
+     "eng_Latn-spa_Latn": 0.9157,
+     "eng_Latn-zho_Hans": 0.9305,
+     "rus_Cyrl-eng_Latn": 0.9253,
+     "spa_Latn-eng_Latn": 0.8456,
+     "zho_Hans-eng_Latn": 0.9176
+    }
+   },
+   "cov18c_rec_cusum": {
+    "mean": 0.8828,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8212,
+     "deu_Latn-eng_Latn": 0.8303,
+     "eng_Latn-arb_Arab": 0.8904,
+     "eng_Latn-deu_Latn": 0.9027,
+     "eng_Latn-rus_Cyrl": 0.8721,
+     "eng_Latn-spa_Latn": 0.9116,
+     "eng_Latn-zho_Hans": 0.9181,
+     "rus_Cyrl-eng_Latn": 0.9301,
+     "spa_Latn-eng_Latn": 0.8365,
+     "zho_Hans-eng_Latn": 0.9147
+    }
+   },
+   "cov18c_prec_scan": {
+    "mean": 0.6857,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7266,
+     "deu_Latn-eng_Latn": 0.6123,
+     "eng_Latn-arb_Arab": 0.6528,
+     "eng_Latn-deu_Latn": 0.7044,
+     "eng_Latn-rus_Cyrl": 0.6815,
+     "eng_Latn-spa_Latn": 0.6012,
+     "eng_Latn-zho_Hans": 0.6773,
+     "rus_Cyrl-eng_Latn": 0.6337,
+     "spa_Latn-eng_Latn": 0.7535,
+     "zho_Hans-eng_Latn": 0.8141
+    }
+   },
+   "cov18c_prec_cusum": {
+    "mean": 0.6862,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.735,
+     "deu_Latn-eng_Latn": 0.6207,
+     "eng_Latn-arb_Arab": 0.6329,
+     "eng_Latn-deu_Latn": 0.7024,
+     "eng_Latn-rus_Cyrl": 0.6847,
+     "eng_Latn-spa_Latn": 0.6055,
+     "eng_Latn-zho_Hans": 0.6758,
+     "rus_Cyrl-eng_Latn": 0.6388,
+     "spa_Latn-eng_Latn": 0.757,
+     "zho_Hans-eng_Latn": 0.8088
+    }
+   },
+   "z_hall_c12_sum": {
+    "mean": 0.7374,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7827,
+     "deu_Latn-eng_Latn": 0.6522,
+     "eng_Latn-arb_Arab": 0.7418,
+     "eng_Latn-deu_Latn": 0.7871,
+     "eng_Latn-rus_Cyrl": 0.7415,
+     "eng_Latn-spa_Latn": 0.6883,
+     "eng_Latn-zho_Hans": 0.746,
+     "rus_Cyrl-eng_Latn": 0.6393,
+     "spa_Latn-eng_Latn": 0.7364,
+     "zho_Hans-eng_Latn": 0.8583
+    }
+   },
+   "z_hall_c12_min": {
+    "mean": 0.7434,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7696,
+     "deu_Latn-eng_Latn": 0.6599,
+     "eng_Latn-arb_Arab": 0.7469,
+     "eng_Latn-deu_Latn": 0.8103,
+     "eng_Latn-rus_Cyrl": 0.7329,
+     "eng_Latn-spa_Latn": 0.7272,
+     "eng_Latn-zho_Hans": 0.7426,
+     "rus_Cyrl-eng_Latn": 0.6645,
+     "spa_Latn-eng_Latn": 0.7367,
+     "zho_Hans-eng_Latn": 0.8439
+    }
+   },
+   "z_hall_c18_sum": {
+    "mean": 0.7468,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.778,
+     "deu_Latn-eng_Latn": 0.6594,
+     "eng_Latn-arb_Arab": 0.7482,
+     "eng_Latn-deu_Latn": 0.7991,
+     "eng_Latn-rus_Cyrl": 0.7532,
+     "eng_Latn-spa_Latn": 0.7044,
+     "eng_Latn-zho_Hans": 0.7577,
+     "rus_Cyrl-eng_Latn": 0.6551,
+     "spa_Latn-eng_Latn": 0.7526,
+     "zho_Hans-eng_Latn": 0.8604
+    }
+   },
+   "z_hall_c18_min": {
+    "mean": 0.7548,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7744,
+     "deu_Latn-eng_Latn": 0.6601,
+     "eng_Latn-arb_Arab": 0.7718,
+     "eng_Latn-deu_Latn": 0.8185,
+     "eng_Latn-rus_Cyrl": 0.7561,
+     "eng_Latn-spa_Latn": 0.7355,
+     "eng_Latn-zho_Hans": 0.7477,
+     "rus_Cyrl-eng_Latn": 0.6657,
+     "spa_Latn-eng_Latn": 0.7579,
+     "zho_Hans-eng_Latn": 0.8604
+    }
+   },
+   "z_omit_c12_sum": {
+    "mean": 0.8296,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7896,
+     "deu_Latn-eng_Latn": 0.7451,
+     "eng_Latn-arb_Arab": 0.8255,
+     "eng_Latn-deu_Latn": 0.8826,
+     "eng_Latn-rus_Cyrl": 0.8416,
+     "eng_Latn-spa_Latn": 0.8376,
+     "eng_Latn-zho_Hans": 0.8897,
+     "rus_Cyrl-eng_Latn": 0.8199,
+     "spa_Latn-eng_Latn": 0.7647,
+     "zho_Hans-eng_Latn": 0.8998
+    }
+   },
+   "z_omit_c12_min": {
+    "mean": 0.8193,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7867,
+     "deu_Latn-eng_Latn": 0.7482,
+     "eng_Latn-arb_Arab": 0.7899,
+     "eng_Latn-deu_Latn": 0.8686,
+     "eng_Latn-rus_Cyrl": 0.8192,
+     "eng_Latn-spa_Latn": 0.8271,
+     "eng_Latn-zho_Hans": 0.8669,
+     "rus_Cyrl-eng_Latn": 0.8209,
+     "spa_Latn-eng_Latn": 0.7666,
+     "zho_Hans-eng_Latn": 0.8991
+    }
+   },
+   "z_omit_c18_sum": {
+    "mean": 0.8559,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8225,
+     "deu_Latn-eng_Latn": 0.771,
+     "eng_Latn-arb_Arab": 0.8413,
+     "eng_Latn-deu_Latn": 0.8975,
+     "eng_Latn-rus_Cyrl": 0.8604,
+     "eng_Latn-spa_Latn": 0.8715,
+     "eng_Latn-zho_Hans": 0.9033,
+     "rus_Cyrl-eng_Latn": 0.8684,
+     "spa_Latn-eng_Latn": 0.8036,
+     "zho_Hans-eng_Latn": 0.9194
+    }
+   },
+   "z_omit_c18_min": {
+    "mean": 0.8512,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.829,
+     "deu_Latn-eng_Latn": 0.7717,
+     "eng_Latn-arb_Arab": 0.8383,
+     "eng_Latn-deu_Latn": 0.8878,
+     "eng_Latn-rus_Cyrl": 0.848,
+     "eng_Latn-spa_Latn": 0.8639,
+     "eng_Latn-zho_Hans": 0.8861,
+     "rus_Cyrl-eng_Latn": 0.8849,
+     "spa_Latn-eng_Latn": 0.801,
+     "zho_Hans-eng_Latn": 0.9011
+    }
+   },
+   "z_all_c18_sum": {
+    "mean": 0.8115,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.804,
+     "deu_Latn-eng_Latn": 0.7276,
+     "eng_Latn-arb_Arab": 0.8141,
+     "eng_Latn-deu_Latn": 0.8602,
+     "eng_Latn-rus_Cyrl": 0.807,
+     "eng_Latn-spa_Latn": 0.8205,
+     "eng_Latn-zho_Hans": 0.8468,
+     "rus_Cyrl-eng_Latn": 0.7691,
+     "spa_Latn-eng_Latn": 0.7612,
+     "zho_Hans-eng_Latn": 0.9042
+    }
+   },
+   "z_all_c18_min": {
+    "mean": 0.8107,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8045,
+     "deu_Latn-eng_Latn": 0.7255,
+     "eng_Latn-arb_Arab": 0.8134,
+     "eng_Latn-deu_Latn": 0.8562,
+     "eng_Latn-rus_Cyrl": 0.8068,
+     "eng_Latn-spa_Latn": 0.8211,
+     "eng_Latn-zho_Hans": 0.8291,
+     "rus_Cyrl-eng_Latn": 0.7844,
+     "spa_Latn-eng_Latn": 0.7696,
+     "zho_Hans-eng_Latn": 0.8963
+    }
+   },
+   "base_alti_mean": {
+    "mean": 0.5949,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6419,
+     "deu_Latn-eng_Latn": 0.6032,
+     "eng_Latn-arb_Arab": 0.5324,
+     "eng_Latn-deu_Latn": 0.5665,
+     "eng_Latn-rus_Cyrl": 0.5775,
+     "eng_Latn-spa_Latn": 0.6205,
+     "eng_Latn-zho_Hans": 0.4337,
+     "rus_Cyrl-eng_Latn": 0.526,
+     "spa_Latn-eng_Latn": 0.6714,
+     "zho_Hans-eng_Latn": 0.7761
+    }
+   },
+   "base_alti_t_mean": {
+    "mean": 0.7814,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.6556,
+     "deu_Latn-eng_Latn": 0.8114,
+     "eng_Latn-arb_Arab": 0.756,
+     "eng_Latn-deu_Latn": 0.8408,
+     "eng_Latn-rus_Cyrl": 0.7797,
+     "eng_Latn-spa_Latn": 0.8434,
+     "eng_Latn-zho_Hans": 0.8844,
+     "rus_Cyrl-eng_Latn": 0.8275,
+     "spa_Latn-eng_Latn": 0.6668,
+     "zho_Hans-eng_Latn": 0.7483
+    }
+   },
+   "base_attn_ot": {
+    "mean": 0.6915,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.5849,
+     "deu_Latn-eng_Latn": 0.75,
+     "eng_Latn-arb_Arab": 0.5966,
+     "eng_Latn-deu_Latn": 0.6701,
+     "eng_Latn-rus_Cyrl": 0.7312,
+     "eng_Latn-spa_Latn": 0.7141,
+     "eng_Latn-zho_Hans": 0.8723,
+     "rus_Cyrl-eng_Latn": 0.8138,
+     "spa_Latn-eng_Latn": 0.6501,
+     "zho_Hans-eng_Latn": 0.5319
+    }
+   },
+   "base_blaser2_qe": {
+    "mean": 0.8382,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8292,
+     "deu_Latn-eng_Latn": 0.7717,
+     "eng_Latn-arb_Arab": 0.8719,
+     "eng_Latn-deu_Latn": 0.8858,
+     "eng_Latn-rus_Cyrl": 0.8199,
+     "eng_Latn-spa_Latn": 0.84,
+     "eng_Latn-zho_Hans": 0.8967,
+     "rus_Cyrl-eng_Latn": 0.8435,
+     "spa_Latn-eng_Latn": 0.7907,
+     "zho_Hans-eng_Latn": 0.8323
+    }
+   },
+   "base_comet_qe": {
+    "mean": 0.6959,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7717,
+     "deu_Latn-eng_Latn": 0.6426,
+     "eng_Latn-arb_Arab": 0.6938,
+     "eng_Latn-deu_Latn": 0.7101,
+     "eng_Latn-rus_Cyrl": 0.5154,
+     "eng_Latn-spa_Latn": 0.698,
+     "eng_Latn-zho_Hans": 0.7117,
+     "rus_Cyrl-eng_Latn": 0.7099,
+     "spa_Latn-eng_Latn": 0.6951,
+     "zho_Hans-eng_Latn": 0.8106
+    }
+   },
+   "base_labse": {
+    "mean": 0.8239,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7966,
+     "deu_Latn-eng_Latn": 0.7528,
+     "eng_Latn-arb_Arab": 0.8296,
+     "eng_Latn-deu_Latn": 0.8754,
+     "eng_Latn-rus_Cyrl": 0.8416,
+     "eng_Latn-spa_Latn": 0.8218,
+     "eng_Latn-zho_Hans": 0.9106,
+     "rus_Cyrl-eng_Latn": 0.7785,
+     "spa_Latn-eng_Latn": 0.7731,
+     "zho_Hans-eng_Latn": 0.8587
+    }
+   },
+   "base_laser": {
+    "mean": 0.7383,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7012,
+     "deu_Latn-eng_Latn": 0.6597,
+     "eng_Latn-arb_Arab": 0.8003,
+     "eng_Latn-deu_Latn": 0.7024,
+     "eng_Latn-rus_Cyrl": 0.7227,
+     "eng_Latn-spa_Latn": 0.7906,
+     "eng_Latn-zho_Hans": 0.7029,
+     "rus_Cyrl-eng_Latn": 0.7269,
+     "spa_Latn-eng_Latn": 0.7495,
+     "zho_Hans-eng_Latn": 0.8272
+    }
+   },
+   "base_log_loss": {
+    "mean": 0.6627,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7125,
+     "deu_Latn-eng_Latn": 0.5773,
+     "eng_Latn-arb_Arab": 0.6837,
+     "eng_Latn-deu_Latn": 0.6968,
+     "eng_Latn-rus_Cyrl": 0.5448,
+     "eng_Latn-spa_Latn": 0.7332,
+     "eng_Latn-zho_Hans": 0.5297,
+     "rus_Cyrl-eng_Latn": 0.5654,
+     "spa_Latn-eng_Latn": 0.7558,
+     "zho_Hans-eng_Latn": 0.8279
+    }
+   },
+   "base_log_loss_legacy": {
+    "mean": 0.6557,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7069,
+     "deu_Latn-eng_Latn": 0.5845,
+     "eng_Latn-arb_Arab": 0.7042,
+     "eng_Latn-deu_Latn": 0.6798,
+     "eng_Latn-rus_Cyrl": 0.5151,
+     "eng_Latn-spa_Latn": 0.6965,
+     "eng_Latn-zho_Hans": 0.5128,
+     "rus_Cyrl-eng_Latn": 0.5895,
+     "spa_Latn-eng_Latn": 0.7149,
+     "zho_Hans-eng_Latn": 0.8527
+    }
+   },
+   "base_sonar_cosine": {
+    "mean": 0.8607,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.8333,
+     "deu_Latn-eng_Latn": 0.785,
+     "eng_Latn-arb_Arab": 0.8622,
+     "eng_Latn-deu_Latn": 0.9025,
+     "eng_Latn-rus_Cyrl": 0.8806,
+     "eng_Latn-spa_Latn": 0.9084,
+     "eng_Latn-zho_Hans": 0.8889,
+     "rus_Cyrl-eng_Latn": 0.8468,
+     "spa_Latn-eng_Latn": 0.8375,
+     "zho_Hans-eng_Latn": 0.8615
+    }
+   },
+   "base_xnli": {
+    "mean": 0.7982,
+    "dirs": {
+     "arb_Arab-eng_Latn": 0.7572,
+     "deu_Latn-eng_Latn": 0.6665,
+     "eng_Latn-arb_Arab": 0.802,
+     "eng_Latn-deu_Latn": 0.8754,
+     "eng_Latn-rus_Cyrl": 0.7829,
+     "eng_Latn-spa_Latn": 0.84,
+     "eng_Latn-zho_Hans": 0.8539,
+     "rus_Cyrl-eng_Latn": 0.8143,
+     "spa_Latn-eng_Latn": 0.7423,
+     "zho_Hans-eng_Latn": 0.8475
+    }
+   }
+  }
+ }
+}

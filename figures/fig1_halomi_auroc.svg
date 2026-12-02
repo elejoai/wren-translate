@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430">
+
+  <style>
+    .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .sub   { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .lbl   { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e293b; }
+    .val   { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .tick  { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+    .grid  { stroke: #e2e8f0; stroke-width: 1; }
+    .axis  { stroke: #94a3b8; stroke-width: 1.2; }
+  </style>
+
+<rect width="840" height="430" fill="#ffffff" rx="8"/>
+<text x="24" y="32" class="title">HalOmi Zero-Retrain Self-Check AUROC (10 Directions, 1,537 Rows)</text>
+<text x="24" y="52" class="sub">100% commercial_ok Wren M6-6L beats 1.2–2.2 GB external QE models with 0 MB extra weights (0.9152 hall / 0.8884 omit)</text>
+<rect x="530" y="64" width="12" height="12" fill="#2563eb" rx="2"/><text x="547" y="74" class="tick">Hallucination AUROC</text>
+<rect x="675" y="64" width="12" height="12" fill="#0d9488" rx="2"/><text x="692" y="74" class="tick">Omission AUROC</text>
+<line x1="245.0" y1="88" x2="245.0" y2="386" class="grid"/>
+<text x="245.0" y="404" text-anchor="middle" class="tick">0.65</text>
+<line x1="326.1" y1="88" x2="326.1" y2="386" class="grid"/>
+<text x="326.1" y="404" text-anchor="middle" class="tick">0.70</text>
+<line x1="407.1" y1="88" x2="407.1" y2="386" class="grid"/>
+<text x="407.1" y="404" text-anchor="middle" class="tick">0.75</text>
+<line x1="488.2" y1="88" x2="488.2" y2="386" class="grid"/>
+<text x="488.2" y="404" text-anchor="middle" class="tick">0.80</text>
+<line x1="569.2" y1="88" x2="569.2" y2="386" class="grid"/>
+<text x="569.2" y="404" text-anchor="middle" class="tick">0.85</text>
+<line x1="650.3" y1="88" x2="650.3" y2="386" class="grid"/>
+<text x="650.3" y="404" text-anchor="middle" class="tick">0.90</text>
+<line x1="731.4" y1="88" x2="731.4" y2="386" class="grid"/>
+<text x="731.4" y="404" text-anchor="middle" class="tick">0.95</text>
+<rect x="16" y="94" width="808" height="40" fill="#eff6ff" rx="4"/>
+<text x="235" y="118" text-anchor="end" class="lbl">Wren N1 M6-6L (Clean, 0 MB)</text>
+<rect x="245" y="100" width="429.9" height="13" fill="#1d4ed8" rx="2"/>
+<text x="679.9" y="111" class="val">0.9152</text>
+<rect x="245" y="116" width="386.5" height="13" fill="#0f766e" rx="2"/>
+<text x="636.5" y="127" class="val">0.8884</text>
+<rect x="16" y="141" width="808" height="40" fill="#eff6ff" rx="4"/>
+<text x="235" y="165" text-anchor="end" class="lbl">Wren N1 t5g7 (Dev, 0 MB)</text>
+<rect x="245" y="147" width="449.4" height="13" fill="#1d4ed8" rx="2"/>
+<text x="699.4" y="158" class="val">0.9272</text>
+<rect x="245" y="163" width="385.2" height="13" fill="#0f766e" rx="2"/>
+<text x="635.2" y="174" class="val">0.8876</text>
+<text x="235" y="212" text-anchor="end" class="lbl">LaBSE (~1.8 GB external)</text>
+<rect x="245" y="194" width="388.3" height="13" fill="#93c5fd" rx="2"/>
+<text x="638.3" y="205" class="val">0.8895</text>
+<rect x="245" y="210" width="281.9" height="13" fill="#99f6e4" rx="2"/>
+<text x="531.9" y="221" class="val">0.8239</text>
+<text x="235" y="259" text-anchor="end" class="lbl">BLASER-2 QE (~1.5 GB)</text>
+<rect x="245" y="241" width="382.6" height="13" fill="#93c5fd" rx="2"/>
+<text x="632.6" y="252" class="val">0.8860</text>
+<rect x="245" y="257" width="305.1" height="13" fill="#99f6e4" rx="2"/>
+<text x="555.1" y="268" class="val">0.8382</text>
+<text x="235" y="306" text-anchor="end" class="lbl">SONAR (~1.2 GB external)</text>
+<rect x="245" y="288" width="350.0" height="13" fill="#93c5fd" rx="2"/>
+<text x="600.0" y="299" class="val">0.8659</text>
+<rect x="245" y="304" width="341.6" height="13" fill="#99f6e4" rx="2"/>
+<text x="591.6" y="315" class="val">0.8607</text>
+<text x="235" y="353" text-anchor="end" class="lbl">COMET-QE (~2.2 GB)</text>
+<rect x="245" y="335" width="356.0" height="13" fill="#93c5fd" rx="2"/>
+<text x="606.0" y="346" class="val">0.8696</text>
+<rect x="245" y="351" width="74.4" height="13" fill="#99f6e4" rx="2"/>
+<text x="324.4" y="362" class="val">0.6959</text>
+</svg>
